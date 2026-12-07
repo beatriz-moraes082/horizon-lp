@@ -44,7 +44,6 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .sand{background:var(--sand)}
 .center{text-align:center}
 .center .lead{margin-left:auto;margin-right:auto}
-.tbc{display:inline-block;font-family:var(--f-label);font-size:.78em;letter-spacing:.06em;background:#FFE8A3;color:#6B4E00;border:1px dashed #C9A227;padding:0 6px;border-radius:3px;vertical-align:.06em;text-transform:none;font-weight:500;line-height:1.5}
 
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--f-label);font-weight:500;font-size:15px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:17px 30px;border:1px solid var(--bronze);background:var(--bronze);color:#fff;transition:color .35s var(--ease),border-color .35s;text-align:center;isolation:isolate}
 .btn::before{content:"";position:absolute;inset:0;background:#6F5536;transform:translateX(-101%);transition:transform .45s var(--ease);z-index:-1}
@@ -208,8 +207,6 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .contato .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,19,18,.55),transparent 50%)}
 .contato .fm{padding:clamp(56px,7vw,100px) var(--gut);max-width:720px}
 .fm .lead{margin-top:14px;color:#E6E0D8}
-.fm ul.ganha{list-style:none;margin-top:18px;display:grid;gap:6px;font-size:15.5px}
-.fm ul.ganha li::before{content:"✓";color:var(--bronze-l);margin-right:10px}
 form{margin-top:30px;display:grid;gap:18px}
 .f{position:relative}
 .f label.t{display:block;font-family:var(--f-label);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze-l);margin-bottom:8px}
@@ -237,7 +234,6 @@ fieldset.err .opts span{border-color:#E08A6A}
 .chk a{color:var(--bronze-l)}
 .chk.err{color:#E8A58C}
 form .btn{width:100%;margin-top:8px}
-.seguro{font-size:13px;color:#9A938A;text-align:center}
 .ok{display:none;padding-top:24px}
 .ok.on{display:block}
 .ok .check{width:64px;height:64px;margin-bottom:22px}
@@ -260,13 +256,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(34,33,32,.97);box-shadow:0 -8px 24px rgba(0,0,0,.2);transform:translateY(110%);transition:transform .45s var(--ease)}
 .bar.show{transform:none}
 .bar .btn{flex:1;padding:15px 12px;font-size:14px}
-.bar .wa-mini{flex:none;width:52px;display:grid;place-items:center;background:#25D366;border-radius:2px}
-.bar .wa-mini svg{width:26px;height:26px;fill:#fff}
-.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .3s var(--ease),opacity .4s;transform:scale(0);opacity:0}
-.wa.show{transform:scale(1);opacity:1}
-.wa.show:hover{transform:scale(1.08)}
-.wa svg{width:30px;height:30px;fill:#fff}
-@media (max-width:760px){.bar{display:flex}.wa{display:none}}
+@media (max-width:760px){.bar{display:flex}}
 
 /* ===== REVELAÇÃO NO SCROLL ===== */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--dl,0s)}
@@ -356,7 +346,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
         <div class="bd">
           <h3>Frontal vista mar</h3>
           <div class="meta"><span>75,72 m²</span><span>3 vagas</span></div>
-          <p>As mais procuradas.</p>
+          <p>De frente para o mar.</p>
           <span class="go">Ver valores →</span>
         </div>
       </a>
@@ -497,12 +487,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
   <div class="ph" role="img" aria-label="Executivo olhando o mar pela janela"></div>
   <div class="fm">
     <h2 class="rv">Receba a tabela de salas disponíveis</h2>
-    <p class="lead rv">Um especialista do Horizon envia pelo WhatsApp:</p>
-    <ul class="ganha rv">
-      <li>Salas disponíveis e valores atualizados</li>
-      <li>Simulação de parcelas para a sua sala</li>
-      <li>Plantas e condições do grupo</li>
-    </ul>
+    <p class="lead rv">Preencha os campos e um especialista do Horizon envia pelo WhatsApp as salas disponíveis com os valores atualizados.</p>
 
     <!-- DEV: ligar o envio ao CRM (Kommo) / webhook. Hoje o formulário valida, dispara o evento no dataLayer e mostra a tela de sucesso. -->
     <form id="form" novalidate>
@@ -535,17 +520,15 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
         </div>
       </fieldset>
 
-      <label class="chk" id="chk-wrap"><input type="checkbox" id="lgpd" name="lgpd"> <span>Concordo com a <a href="#" target="_blank" rel="noopener">Política de Privacidade</a>. <span class="tbc">[link]</span></span></label>
+      <label class="chk" id="chk-wrap"><input type="checkbox" id="lgpd" name="lgpd"> <span>Autorizo o contato da equipe do Horizon pelo WhatsApp e por e-mail sobre este empreendimento.</span></label>
 
       <button class="btn" type="submit">Quero a tabela de salas <span class="ar">→</span></button>
-      <p class="seguro">Seus dados ficam só com a equipe do Horizon.</p>
     </form>
 
     <div class="ok" id="ok" role="status" aria-live="polite">
       <svg class="check" viewBox="0 0 64 64" fill="none" stroke="#B99772" stroke-width="2" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33l8 8 16-17"/></svg>
       <h3>Recebemos seus dados!</h3>
       <p>Um especialista do Horizon vai falar com você pelo WhatsApp em breve.</p>
-      <a class="btn" id="ok-wa" href="#" target="_blank" rel="noopener">Chamar agora no WhatsApp</a>
     </div>
   </div>
 </section>
@@ -559,28 +542,19 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
       <span>Av. Doutor Antônio Gouveia, 61, sala 307 · Maceió/AL</span>
       <a href="tel:+5582982294001">(82) 98229-4001</a>
     </div>
-    <p class="legal">Atendendo à Lei 8.078/90, as imagens são meramente ilustrativas e podem ter alterações de cores, materiais e tonalidades. Móveis e equipamentos não estão incluídos. Valores, condições e disponibilidade sujeitos a alteração. Certificações EDGE e Fitwel em processo. Projeto arquitetônico: Mariano Teixeira · Construção: Plano A Engenharia · Realização e incorporação: Markup. CNPJ <span class="tbc">[X]</span>.</p>
+    <p class="legal">Atendendo à Lei 8.078/90, as imagens são meramente ilustrativas e podem ter alterações de cores, materiais e tonalidades. Móveis e equipamentos não estão incluídos. Valores, condições e disponibilidade sujeitos a alteração. Certificações EDGE e Fitwel em processo. Projeto arquitetônico: Mariano Teixeira · Construção: Plano A Engenharia · Realização e incorporação: Markup.</p>
   </div>
 </footer>
 
 <!-- barra fixa de conversão no celular -->
 <div class="bar" id="bar">
   <a class="btn" href="#contato">Quero a tabela de salas</a>
-  <a class="wa-mini js-wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9z"/></svg></a>
 </div>
-<a class="wa js-wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9z"/></svg>
-</a>
 
 <script>
-/* ===== Configuração (DEV preencher) ===== */
-var WHATSAPP_NUMERO = ''; // só números com DDI, ex.: 5582999999999  [confirmar com a Markup]
-var WHATSAPP_MSG = 'Olá! Vim pelo site do Horizon Trade Center e quero receber a tabela de salas.';
-var waLink = 'https://wa.me/' + WHATSAPP_NUMERO + '?text=' + encodeURIComponent(WHATSAPP_MSG);
-document.querySelectorAll('.js-wa, #ok-wa').forEach(function(a){ a.href = waLink; });
 
 var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var hdr = document.getElementById('hdr'), wa = document.getElementById('wa'), bar = document.getElementById('bar');
+var hdr = document.getElementById('hdr'), bar = document.getElementById('bar');
 var contato = document.getElementById('contato');
 
 /* ===== Header, botão de WhatsApp e barra fixa ===== */
@@ -592,7 +566,6 @@ function onScroll(){
   if (y < lastY - 2) hdr.classList.remove('hide');
   var r = contato.getBoundingClientRect();
   var noForm = r.top < vh * .7 && r.bottom > 0; // some enquanto o formulário está na tela
-  wa.classList.toggle('show', y > vh * .6 && !noForm);
   bar.classList.toggle('show', y > vh * .6 && !noForm);
   lastY = y;
 }
