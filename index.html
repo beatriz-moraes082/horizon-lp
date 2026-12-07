@@ -6,9 +6,9 @@
 <!-- Versão de aprovação: não indexar. Tirar esta linha e o robots.txt quando for ao ar no domínio da Markup. -->
 <meta name="robots" content="noindex, nofollow">
 <title>Horizon Trade Center | Salas comerciais à beira-mar em Maceió</title>
-<meta name="description" content="Horizon Trade Center, o novo polo corporativo à beira-mar de Maceió. Salas de 41 a 111 m² na Praia da Avenida, com obra a preço de custo quitada em 60 meses.">
-<meta property="og:title" content="Horizon Trade Center | No horizonte é onde tudo começa">
-<meta property="og:description" content="Salas comerciais à beira-mar na Praia da Avenida, Maceió. Obra a preço de custo, quitada em 60 meses.">
+<meta name="description" content="Salas comerciais à beira-mar na Praia da Avenida, Maceió. Obra a preço de custo, quitada em 60 meses. Receba a tabela de salas disponíveis.">
+<meta property="og:title" content="Horizon Trade Center | Salas à beira-mar em Maceió">
+<meta property="og:description" content="Obra a preço de custo, quitada em 60 meses. Receba a tabela de salas disponíveis.">
 <meta property="og:image" content="img/fachada.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,39 +31,31 @@ a{color:inherit}
 button{font:inherit;cursor:pointer}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
 section{position:relative}
-.pad{padding:clamp(80px,11vw,140px) 0}
-
+.pad{padding:clamp(72px,9vw,120px) 0}
 .eyebrow{font-family:var(--f-label);font-weight:500;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--bronze)}
 h1,h2,h3{font-family:var(--f-title);font-weight:300;text-transform:uppercase;letter-spacing:.12em;line-height:1.22;color:var(--bronze)}
-h1{font-size:clamp(32px,5.4vw,64px);font-weight:200;letter-spacing:.1em}
 h2{font-size:clamp(24px,3.2vw,38px)}
 h3{font-size:clamp(17px,1.8vw,20px)}
 .dark h2,.dark h3{color:var(--bronze-l)}
 .lead{font-size:clamp(17px,1.5vw,19px);max-width:52ch}
-.mt{margin-top:16px}
 .small{font-size:13px;color:var(--muted);line-height:1.55}
 .dark{background:var(--ink);color:#D9D3CB}
 .dark .small{color:#9A938A}
 .sand{background:var(--sand)}
-.rule{width:72px;height:1px;background:var(--bronze);margin:22px 0;transform-origin:left}
-
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
 .tbc{display:inline-block;font-family:var(--f-label);font-size:.78em;letter-spacing:.06em;background:#FFE8A3;color:#6B4E00;border:1px dashed #C9A227;padding:0 6px;border-radius:3px;vertical-align:.06em;text-transform:none;font-weight:500;line-height:1.5}
-
-.bars{position:absolute;display:flex;gap:6px;pointer-events:none;z-index:2}
-.bars i{display:block;width:3px;height:100%;background:linear-gradient(var(--bronze-l),var(--bronze));transform-origin:top}
 
 .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--f-label);font-weight:500;font-size:15px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:17px 30px;border:1px solid var(--bronze);background:var(--bronze);color:#fff;transition:color .35s var(--ease),border-color .35s;text-align:center;isolation:isolate}
 .btn::before{content:"";position:absolute;inset:0;background:#6F5536;transform:translateX(-101%);transition:transform .45s var(--ease);z-index:-1}
 .btn:hover::before{transform:none}
 .btn .ar{display:inline-block;transition:transform .35s var(--ease)}
 .btn:hover .ar{transform:translateX(5px)}
-.btn.ghost{background:transparent;color:var(--bronze)}
-.btn.ghost::before{background:var(--bronze)}
-.btn.ghost:hover{color:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn.ghost::before{background:#fff}
+.btn.ghost:hover{color:var(--ink)}
 .cta-row{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px}
-
-/* camadas de foto com profundidade */
-.plx{position:absolute;left:0;right:0;top:-12%;bottom:-12%;background-size:cover;background-position:center;will-change:transform;z-index:0}
+.center .cta-row{justify-content:center}
 
 /* ===== HEADER ===== */
 .hdr{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,transform .45s var(--ease)}
@@ -79,7 +71,7 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 
 /* ===== HERO ===== */
 .hero{min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1a1918}
-.hero .plx{background-image:url(img/fachada.jpg);background-position:70% 40%;top:-20%;bottom:-20%}
+.hero .plx{position:absolute;left:0;right:0;top:-20%;bottom:-20%;background:url(img/fachada.jpg) 70% 40%/cover;will-change:transform}
 .hero .plx>div{position:absolute;inset:0;background:inherit;animation:kb 9s var(--ease) both}
 @keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,19,18,.9) 0%,rgba(20,19,18,.72) 40%,rgba(20,19,18,.1) 74%),linear-gradient(180deg,rgba(20,19,18,.55) 0%,rgba(20,19,18,0) 26%,rgba(20,19,18,0) 60%,rgba(20,19,18,.85) 100%)}
@@ -87,71 +79,65 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .selo{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-label);font-weight:500;font-size:13px;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(255,255,255,.45);padding:8px 14px;margin-bottom:26px;background:rgba(0,0,0,.18)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--bronze-l);flex:none;box-shadow:0 0 0 0 rgba(185,151,114,.7);animation:pulse 2.4s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(185,151,114,0)}100%{box-shadow:0 0 0 0 rgba(185,151,114,0)}}
-.hero h1{color:#fff;font-size:clamp(26px,3.4vw,46px);max-width:24ch}
-.hero h1 .ln:nth-child(2){font-size:.72em;margin-top:.5em;letter-spacing:.14em;color:rgba(255,255,255,.88)}
+.hero h1{color:#fff;font-weight:200;font-size:clamp(26px,3.4vw,46px);letter-spacing:.1em;max-width:24ch}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln>span{display:block;transform:translateY(105%);animation:lnup 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2){font-size:.72em;margin-top:.5em;letter-spacing:.14em;color:rgba(255,255,255,.88)}
 .hero h1 .ln:nth-child(2)>span{animation-delay:.14s}
 @keyframes lnup{to{transform:none}}
-.hero .sub{margin-top:22px;max-width:46ch;font-size:clamp(17px,1.7vw,20px);color:rgba(255,255,255,.92)}
 .ld{opacity:0;transform:translateY(24px);animation:ldup 1s var(--ease) forwards;animation-delay:var(--d,0s)}
 @keyframes ldup{to{opacity:1;transform:none}}
-.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin-top:44px}
+.stats{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;margin-top:40px}
 .stats div{padding:0 clamp(18px,3vw,40px);border-left:1px solid rgba(255,255,255,.25)}
 .stats div:first-child{padding-left:0;border-left:0}
-.stats b{display:block;font-family:var(--f-title);font-weight:200;font-size:clamp(28px,3.2vw,42px);line-height:1.05;letter-spacing:.02em;color:#fff}
+.stats b{display:block;font-weight:200;font-size:clamp(28px,3.2vw,42px);line-height:1.05;letter-spacing:.02em;color:#fff}
 .stats b .pre{font-size:.42em;letter-spacing:.14em;text-transform:uppercase;margin-right:.35em;font-weight:300;vertical-align:.25em}
 .stats>div>span{display:block;margin-top:8px;font-family:var(--f-label);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.78)}
-.hero .bars{right:var(--gut);top:0;height:34vh}
-.hero .bars i{animation:grow 1.6s var(--ease) both .5s}
-.hero .bars i:nth-child(2){height:82%;animation-delay:.65s}.hero .bars i:nth-child(3){height:64%;animation-delay:.8s}
-@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 .cue{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--f-label);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);text-decoration:none}
 .cue i{display:block;width:1px;height:44px;background:rgba(255,255,255,.25);position:relative;overflow:hidden}
 .cue i::after{content:"";position:absolute;left:0;top:0;width:1px;height:50%;background:#fff;animation:drip 2s var(--ease) infinite}
 @keyframes drip{from{transform:translateY(-100%)}to{transform:translateY(200%)}}
-@media (max-width:1080px){.hero .bars{display:none}.hero::before{background:linear-gradient(180deg,rgba(20,19,18,.6) 0%,rgba(20,19,18,.55) 35%,rgba(20,19,18,.9) 70%,rgba(20,19,18,.96) 100%)}}
-@media (max-width:760px){
-  .stats{grid-template-columns:auto auto}
-  .hero .plx{background-position:62% center}
-  .cue{display:none}
-}
+@media (max-width:1080px){.hero::before{background:linear-gradient(180deg,rgba(20,19,18,.6) 0%,rgba(20,19,18,.55) 35%,rgba(20,19,18,.9) 70%,rgba(20,19,18,.96) 100%)}}
+@media (max-width:760px){.hero .plx{background-position:62% center}.cue{display:none}.hero .cta-row .btn{width:100%}}
 
-/* ===== FRASE DE TRANSIÇÃO ===== */
-.statement{padding:clamp(110px,16vw,200px) 0;text-align:center}
-.statement p{font-family:var(--f-title);font-weight:200;font-size:clamp(26px,4.2vw,54px);line-height:1.3;letter-spacing:.06em;text-transform:uppercase;color:var(--bronze);max-width:22ch;margin:0 auto}
-.statement .w{opacity:.14;transition:opacity .25s}
-.statement .w.on{opacity:1}
-.statement .bars{left:calc(50% - 10px);top:0;height:70px}
+/* ===== MOTIVOS ===== */
+.motivos{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--sand-2);margin-top:48px}
+.motivos>div{background:var(--paper);padding:32px 26px;transition:background .35s}
+.motivos>div:hover{background:#fff}
+.motivos .ic{width:40px;height:40px;color:var(--bronze);margin-bottom:20px}
+.motivos h3{font-size:16px;letter-spacing:.18em;margin-bottom:10px}
+.motivos p{font-size:16px;line-height:1.5}
+.motivos b{font-weight:400;color:var(--text)}
+@media (max-width:1000px){.motivos{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.motivos{grid-template-columns:1fr}}
 
-/* ===== CONTA ===== */
-.conta-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:52px}
-.compare{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--sand-2)}
-.compare>div{background:var(--sand);padding:30px 26px}
-.compare>div.win{background:var(--ink);color:#E6E0D8}
-.compare h3{font-size:15px;letter-spacing:.22em;margin:14px 0 10px}
-.compare .win h3{color:var(--bronze-l)}
-.compare p{font-size:16px}
-.compare .ico{font-family:var(--f-label);font-size:46px;line-height:1;color:#C7BBA9}
-.compare .win .ico{color:var(--bronze)}
-.m2{border-left:1px solid var(--bronze);padding:6px 0 6px 26px}
-.m2 .big{font-family:var(--f-title);font-weight:200;font-size:clamp(28px,3vw,40px);color:var(--bronze);letter-spacing:.02em;line-height:1.1}
-.m2 .big small{font-size:.42em;letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:8px;font-weight:300}
-.m2 p{margin-top:14px}
-@media (max-width:860px){.conta-grid{grid-template-columns:1fr}}
-@media (max-width:520px){.compare{grid-template-columns:1fr}}
+/* ===== SALAS ===== */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.card{background:#fff;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -20px rgba(34,33,32,.35)}
+.card .ri{overflow:hidden}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover img{transform:scale(1.06)}
+.card .bd{padding:22px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:17px;letter-spacing:.14em}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px}
+.card .meta span{font-family:var(--f-label);font-size:13px;letter-spacing:.08em;border:1px solid var(--line);padding:2px 8px}
+.card p{font-size:15.5px;margin-top:auto;padding-top:8px}
+.card .go{font-family:var(--f-label);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze);margin-top:6px}
+@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.cards{grid-template-columns:1fr}}
 
 /* ===== GALERIA ===== */
 .gal-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .gal-nav{display:flex;gap:8px}
 .gal-nav button{width:52px;height:52px;border:1px solid var(--bronze);background:transparent;color:var(--bronze);font-size:20px;transition:background .25s,color .25s}
 .gal-nav button:hover{background:var(--bronze);color:#fff}
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px var(--gut) 18px;scrollbar-width:none;max-width:calc(var(--wrap) + (100vw - var(--wrap)) / 2);margin-left:auto;cursor:grab}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px var(--gut) 16px;scrollbar-width:none;max-width:calc(var(--wrap) + (100vw - var(--wrap)) / 2);margin-left:auto;cursor:grab}
 .gal::-webkit-scrollbar{display:none}
 .gal.drag{cursor:grabbing;scroll-snap-type:none}
 .gal.drag img{pointer-events:none}
 @media (max-width:1200px){.gal{max-width:none}}
-.gal figure{flex:0 0 min(78vw,620px);scroll-snap-align:start;overflow:hidden}
+.gal figure{flex:0 0 min(78vw,560px);scroll-snap-align:start;overflow:hidden}
 .gal figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform 1.2s var(--ease)}
 .gal figure:hover img{transform:scale(1.04)}
 .gal figcaption{font-family:var(--f-label);font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:12px;display:flex;gap:12px;align-items:center}
@@ -161,193 +147,70 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .gal-bar .fill{position:absolute;left:0;top:-1px;height:3px;background:var(--bronze);width:10%;transition:width .2s}
 .gal-bar span{font-family:var(--f-label);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 
-/* ===== VÍDEO ===== */
-.video{min-height:min(78vh,720px);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden;background:#111}
-.video .plx{background-image:url(img/sala-reuniao-mar.jpg)}
-.video::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(20,19,18,.55)}
-.video .wrap{position:relative;z-index:2}
-.video h2{color:#fff}
-.play{position:relative;margin:36px auto 0;width:96px;height:96px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(152,120,77,.35);display:grid;place-items:center;transition:transform .4s var(--ease),background .3s;color:#fff}
-.play::before,.play::after{content:"";position:absolute;inset:-1px;border-radius:50%;border:1px solid rgba(255,255,255,.5);animation:ring 2.8s var(--ease) infinite}
-.play::after{animation-delay:1.4s}
-@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
-.play:hover{transform:scale(1.08);background:var(--bronze)}
-.play svg{width:26px;height:26px;margin-left:5px}
-.play-label{display:block;margin-top:16px;font-family:var(--f-label);letter-spacing:.24em;text-transform:uppercase;font-size:13px}
-.modal{position:fixed;inset:0;z-index:100;background:rgba(10,10,10,.9);display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
-.modal.on{opacity:1;visibility:visible}
-.modal .box{width:min(1100px,100%);aspect-ratio:16/9;background:#000;position:relative;display:grid;place-items:center;color:#ccc;text-align:center;padding:20px;transform:scale(.94);transition:transform .45s var(--ease)}
-.modal.on .box{transform:none}
-.modal iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.modal .x{position:absolute;top:-48px;right:0;background:none;border:0;color:#fff;font-size:34px;line-height:1;width:44px;height:44px}
-
-/* ===== REGIÃO ===== */
-.momento{display:grid;grid-template-columns:5fr 6fr;min-height:620px}
-.momento .ph{position:relative;overflow:hidden;min-height:380px}
-.momento .ph .plx{background-image:url(img/cidade-noite.jpg)}
-.momento .tx{padding:clamp(64px,8vw,110px) var(--gut);max-width:680px}
-.steps{list-style:none;margin-top:30px;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:6px;padding:15px 0;border-top:1px solid rgba(185,151,114,.25);align-items:baseline}
-.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--f-label);font-size:20px;color:var(--bronze-l);letter-spacing:.1em}
-@media (max-width:900px){.momento{grid-template-columns:1fr}}
-
 /* ===== LOCALIZAÇÃO ===== */
 .loc-top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:end}
-.selo.light{border-color:var(--line);color:var(--bronze);background:none}
-.selo.light .dot{background:var(--bronze)}
-.map{position:relative;margin-top:56px;overflow:hidden}
+.map{position:relative;margin-top:48px;overflow:hidden}
 .map img{width:100%;aspect-ratio:2386/1110;object-fit:cover}
 .pin{position:absolute;transform:translate(-50%,-100%);font-family:var(--f-label);font-size:clamp(10px,1vw,13px);letter-spacing:.06em;line-height:1.2;color:#fff;background:rgba(34,33,32,.82);border:1px solid rgba(185,151,114,.7);padding:4px 8px;white-space:nowrap;text-align:center;opacity:0;translate:0 -14px;transition:opacity .5s,translate .6s var(--ease);transition-delay:calc(var(--i,0) * 110ms + .4s)}
 .pin::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:18px;background:rgba(255,255,255,.75)}
 .map.in .pin{opacity:1;translate:0 0}
 .pin.me{background:var(--bronze);border-color:var(--bronze);font-size:clamp(11px,1.1vw,14px);letter-spacing:.2em;text-transform:uppercase;padding:6px 12px;transition-delay:.2s}
 .pin.me::after{height:34px;background:var(--bronze)}
-.pin.me::before{content:"";position:absolute;left:50%;top:calc(100% + 34px);width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--bronze);box-shadow:0 0 0 0 rgba(152,120,77,.8);animation:pulse 2.2s infinite}
-.blocos{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:48px}
-.blocos div{padding:28px 22px;border-left:1px solid var(--line)}
+.pin.me::before{content:"";position:absolute;left:50%;top:calc(100% + 34px);width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--bronze);animation:pulse 2.2s infinite}
+.blocos{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:40px}
+.blocos div{padding:26px 22px;border-left:1px solid var(--line)}
 .blocos div:first-child{border-left:0;padding-left:0}
-.blocos b{display:block;font-family:var(--f-title);font-weight:200;font-size:clamp(28px,3vw,40px);color:var(--bronze);line-height:1.1;letter-spacing:.02em}
+.blocos b{display:block;font-weight:200;font-size:clamp(28px,3vw,40px);color:var(--bronze);line-height:1.1}
 .blocos>div>span{font-family:var(--f-label);font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);display:block;margin-top:8px;line-height:1.4}
-.perto{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
-.perto span{font-family:var(--f-label);font-size:14px;letter-spacing:.1em;border:1px solid var(--line);padding:6px 12px;color:var(--text)}
 @media (max-width:860px){
   .loc-top{grid-template-columns:1fr}
-  .blocos{grid-template-columns:1fr 1fr}
-  .blocos div:nth-child(3){border-left:0;padding-left:0}
-  .blocos div:nth-child(n+3){border-top:1px solid var(--line)}
+  .blocos{grid-template-columns:1fr}
+  .blocos div{border-left:0;padding-left:0}
+  .blocos div+div{border-top:1px solid var(--line)}
   .pin:not(.me){display:none}
 }
-
-/* ===== TÉRREO ===== */
-.terreo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
-.terreo-imgs{display:grid;grid-template-columns:3fr 2fr;gap:12px}
-.terreo-imgs .ri:first-child{grid-row:span 2}
-.terreo-imgs img{width:100%;height:100%;object-fit:cover}
-.terreo-imgs .ri:first-child img{aspect-ratio:3/4}
-.terreo-imgs .ri:not(:first-child) img{aspect-ratio:4/3}
-@media (max-width:860px){.terreo{grid-template-columns:1fr}}
-
-/* ===== SALAS ===== */
-.salas-head{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-end}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
-.card{background:#fff;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
-.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -20px rgba(34,33,32,.35)}
-.card .ri{overflow:hidden}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
-.card:hover img{transform:scale(1.06)}
-.card .bd{padding:22px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card .tipo{font-family:var(--f-label);font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.card h3{font-size:17px;letter-spacing:.14em}
-.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-.card .meta span{font-family:var(--f-label);font-size:13px;letter-spacing:.08em;border:1px solid var(--line);padding:2px 8px}
-.card p{font-size:15.5px;margin-top:auto;padding-top:8px}
-.card .flag{color:var(--bronze);font-weight:400}
-.ficha{display:grid;grid-template-columns:300px 1fr;gap:0 40px;margin-top:56px;border-top:1px solid var(--line);padding-top:36px}
-.ficha dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px}
-.ficha dt{font-family:var(--f-label);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze);padding-top:3px}
-.ficha dd{font-size:16px}
-@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.ficha{grid-template-columns:1fr;gap:20px}.ficha dl{grid-template-columns:1fr;gap:2px}.ficha dd{margin-bottom:12px}}
-@media (max-width:520px){.cards{grid-template-columns:1fr}}
-
-/* ===== ROOFTOP ===== */
-.roof{min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#222}
-.roof .plx{background-image:url(img/rooftop-garden.jpg);background-position:center 60%}
-.roof::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(20,19,18,.85) 0%,rgba(20,19,18,.6) 34%,rgba(20,19,18,0) 62%),linear-gradient(0deg,rgba(20,19,18,.45),transparent 40%)}
-.roof .wrap{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:clamp(56px,8vw,104px)}
-.roof .wrap>div{margin-left:auto;max-width:500px}
-.roof h2{color:#fff}
-.roof p{margin-top:20px;color:rgba(255,255,255,.9)}
-.roof .bars{left:var(--gut);top:0;height:110px}
-.roof-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:12px;background:var(--ink)}
-.roof-tiles figure{position:relative;overflow:hidden}
-.roof-tiles img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
-.roof-tiles figure:hover img{transform:scale(1.06)}
-.roof-tiles figcaption{position:absolute;left:0;bottom:0;right:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-family:var(--f-label);font-size:13px;letter-spacing:.22em;text-transform:uppercase}
-@media (max-width:860px){.roof-tiles{grid-template-columns:1fr 1fr}.roof::before{background:linear-gradient(0deg,rgba(20,19,18,.88) 0%,rgba(20,19,18,.4) 60%,rgba(20,19,18,.2))}}
-
-/* ===== INFRA ===== */
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
-.chips button{font-family:var(--f-label);font-size:14px;letter-spacing:.18em;text-transform:uppercase;padding:10px 18px;border:1px solid rgba(185,151,114,.5);background:transparent;color:#D9D3CB;transition:all .25s}
-.chips button[aria-pressed="true"],.chips button:hover{background:var(--bronze);border-color:var(--bronze);color:#fff}
-.infra{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:36px}
-.infra li{list-style:none;padding:15px 0;border-top:1px solid rgba(185,151,114,.2);display:flex;flex-direction:column;gap:2px;font-size:16px;line-height:1.45}
-.infra li small{font-family:var(--f-label);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze-l)}
-.infra li[hidden]{display:none}
-.infra li.pop{animation:pop .5s var(--ease) both;animation-delay:calc(var(--k,0) * 35ms)}
-@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@media (max-width:900px){.infra{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.infra{grid-template-columns:1fr}}
-.marquee{overflow:hidden;background:var(--bronze);color:#fff;padding:18px 0;white-space:nowrap}
-.marquee .track{display:inline-flex;animation:mq 38s linear infinite}
-.marquee span{font-family:var(--f-label);font-weight:500;font-size:clamp(15px,1.6vw,20px);letter-spacing:.32em;padding-right:.32em}
-@keyframes mq{to{transform:translateX(-50%)}}
-
-/* ===== SUSTENTABILIDADE ===== */
-.sust{display:grid;grid-template-columns:5fr 6fr;min-height:560px}
-.sust .ph{position:relative;overflow:hidden;min-height:340px}
-.sust .ph .plx{background-image:url(img/floresta.jpg)}
-.sust .tx{padding:clamp(64px,8vw,110px) var(--gut);max-width:680px}
-.selos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
-.selos div{background:#fff;padding:22px 20px}
-.selos b{font-family:var(--f-title);font-weight:400;font-size:26px;color:var(--bronze);letter-spacing:.04em;display:block;margin-bottom:6px}
-.selos p{font-size:15px;line-height:1.5}
-.tres{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.tres li{font-family:var(--f-label);font-size:14px;letter-spacing:.1em;border:1px solid var(--line);padding:6px 12px}
-@media (max-width:900px){.sust{grid-template-columns:1fr}}
-@media (max-width:520px){.selos{grid-template-columns:1fr}}
 
 /* ===== PAGAMENTO ===== */
 .pay4{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(185,151,114,.25);margin-top:48px}
 .pay4>div{background:var(--ink);padding:30px 24px}
-.pay4 b{display:block;font-family:var(--f-title);font-weight:200;font-size:clamp(28px,3vw,40px);color:var(--bronze-l);line-height:1.1;white-space:nowrap}
+.pay4 b{display:block;font-weight:200;font-size:clamp(28px,3vw,40px);color:var(--bronze-l);line-height:1.1;white-space:nowrap}
 .pay4>div>span{display:block;margin-top:10px;font-size:15.5px;line-height:1.45}
-.etapas{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:56px;counter-reset:e}
+.etapas{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:48px;counter-reset:e}
 .etapas>div{counter-increment:e;padding-top:22px;position:relative}
 .etapas>div::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--bronze);transform:scaleX(0);transform-origin:left;transition:transform 1s var(--ease);transition-delay:var(--dl,0s)}
 .etapas>div.in::after{transform:scaleX(1)}
 .etapas>div::before{content:counter(e,decimal-leading-zero);display:block;font-family:var(--f-label);font-size:14px;letter-spacing:.24em;color:var(--bronze-l);margin-bottom:10px}
 .etapas h3{font-size:16px;letter-spacing:.2em;margin-bottom:8px}
-.tabela{margin-top:56px;overflow-x:auto}
-.tabela table{width:100%;border-collapse:collapse;min-width:560px;font-size:16px}
-.tabela caption{text-align:left;font-family:var(--f-label);font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze-l);margin-bottom:14px}
-.tabela th,.tabela td{padding:14px 16px;border-bottom:1px solid rgba(185,151,114,.2);text-align:left}
-.tabela th{font-family:var(--f-label);font-weight:500;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#B8B0A6}
-.tabela td.v{font-family:var(--f-title);font-weight:300;color:#fff;font-size:18px}
-.tabela tbody tr{transition:background .25s}
-.tabela tbody tr:hover{background:rgba(185,151,114,.08)}
 @media (max-width:900px){.pay4{grid-template-columns:1fr 1fr}.etapas{grid-template-columns:1fr}}
 @media (max-width:460px){.pay4{grid-template-columns:1fr}}
 
-/* ===== INCORPORADORA ===== */
-.inc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
-.port{list-style:none}
-.port li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-top:1px solid var(--line);font-family:var(--f-title);text-transform:uppercase;letter-spacing:.14em;font-size:15px}
-.port li span{font-family:var(--f-label);letter-spacing:.2em;color:var(--muted);font-size:13px;white-space:nowrap}
-.port li.on{color:var(--bronze)}
-.constr{margin-top:28px;display:flex;gap:18px;align-items:center;background:var(--ink);padding:22px 24px;color:#D9D3CB;font-size:15.5px}
-.constr img{height:34px;width:auto;flex:none}
-@media (max-width:860px){.inc{grid-template-columns:1fr}}
+/* ===== CREDIBILIDADE ===== */
+.cred{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px 48px;padding:40px var(--gut);border-bottom:1px solid var(--line);text-align:center}
+.cred div{display:flex;flex-direction:column;gap:4px}
+.cred small{font-family:var(--f-label);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.cred b{font-weight:400;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
 
 /* ===== FAQ ===== */
-.faq{max-width:880px;margin:40px auto 0}
+.faq{max-width:880px;margin:36px auto 0}
 .faq details{border-top:1px solid var(--line)}
 .faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;position:relative;font-weight:400;font-size:18px;transition:color .25s}
+.faq summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;position:relative;font-weight:400;font-size:18px;transition:color .25s}
 .faq summary:hover{color:var(--bronze)}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;border-right:1px solid var(--bronze);border-bottom:1px solid var(--bronze);transform:translateY(-70%) rotate(45deg);transition:transform .3s var(--ease)}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq .ans{overflow:hidden;transition:height .4s var(--ease)}
-.faq .ans p{padding:0 44px 24px 0;color:var(--muted)}
+.faq .ans p{padding:0 44px 22px 0;color:var(--muted)}
 
 /* ===== FORMULÁRIO ===== */
 .contato{display:grid;grid-template-columns:5fr 6fr;min-height:100vh}
-.contato .ph{position:relative;overflow:hidden;min-height:320px}
-.contato .ph .plx{background-image:url(img/retrato.jpg);background-position:30% center}
+.contato .ph{position:relative;overflow:hidden;min-height:320px;background:url(img/retrato.jpg) 30% center/cover}
 .contato .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,19,18,.55),transparent 50%)}
 .contato .fm{padding:clamp(56px,7vw,100px) var(--gut);max-width:720px}
-form{margin-top:32px;display:grid;gap:18px}
+.fm .lead{margin-top:14px;color:#E6E0D8}
+.fm ul.ganha{list-style:none;margin-top:18px;display:grid;gap:6px;font-size:15.5px}
+.fm ul.ganha li::before{content:"✓";color:var(--bronze-l);margin-right:10px}
+form{margin-top:30px;display:grid;gap:18px}
 .f{position:relative}
 .f label.t{display:block;font-family:var(--f-label);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze-l);margin-bottom:8px}
 .f input{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(217,211,203,.4);color:#fff;font:inherit;font-size:17px;padding:10px 0;border-radius:0;outline:none}
@@ -374,6 +237,7 @@ fieldset.err .opts span{border-color:#E08A6A}
 .chk a{color:var(--bronze-l)}
 .chk.err{color:#E8A58C}
 form .btn{width:100%;margin-top:8px}
+.seguro{font-size:13px;color:#9A938A;text-align:center}
 .ok{display:none;padding-top:24px}
 .ok.on{display:block}
 .ok .check{width:64px;height:64px;margin-bottom:22px}
@@ -382,53 +246,45 @@ form .btn{width:100%;margin-top:8px}
 @keyframes draw{to{stroke-dashoffset:0}}
 .ok h3{font-size:clamp(22px,2.6vw,30px);color:var(--bronze-l)}
 .ok p{margin:16px 0 30px}
-@media (max-width:900px){.contato{grid-template-columns:1fr;min-height:0}}
+@media (max-width:900px){.contato{grid-template-columns:1fr;min-height:0}.contato .ph{min-height:260px}}
 
 /* ===== RODAPÉ ===== */
-footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
-.ft-top{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(185,151,114,.2)}
-.ft-top img.lg{height:34px;width:auto;margin-bottom:18px}
-.ft-links{list-style:none;display:grid;gap:8px}
-.ft-links a{text-decoration:none;transition:color .25s}
-.ft-links a:hover{color:var(--bronze-l)}
-.ft-cred{display:grid;gap:10px}
-.ft-cred b{font-weight:400;color:#D9D3CB}
-.legal{margin-top:28px;font-size:12.5px;line-height:1.6;color:#7C756D}
-@media (max-width:860px){.ft-top{grid-template-columns:1fr}}
+footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center;padding-bottom:28px;border-bottom:1px solid rgba(185,151,114,.2)}
+.ft img{height:32px;width:auto}
+.ft a{text-decoration:none}
+.ft a:hover{color:var(--bronze-l)}
+.legal{margin-top:24px;font-size:12px;line-height:1.6;color:#7C756D}
 
+/* ===== CTA FIXO (celular) + WHATSAPP ===== */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(34,33,32,.97);box-shadow:0 -8px 24px rgba(0,0,0,.2);transform:translateY(110%);transition:transform .45s var(--ease)}
+.bar.show{transform:none}
+.bar .btn{flex:1;padding:15px 12px;font-size:14px}
+.bar .wa-mini{flex:none;width:52px;display:grid;place-items:center;background:#25D366;border-radius:2px}
+.bar .wa-mini svg{width:26px;height:26px;fill:#fff}
 .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:transform .3s var(--ease),opacity .4s;transform:scale(0);opacity:0}
 .wa.show{transform:scale(1);opacity:1}
 .wa.show:hover{transform:scale(1.08)}
 .wa svg{width:30px;height:30px;fill:#fff}
+@media (max-width:760px){.bar{display:flex}.wa{display:none}}
 
 /* ===== REVELAÇÃO NO SCROLL ===== */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--dl,0s)}
 .js .rv.in{opacity:1;transform:none}
-.js .rule{transform:scaleX(0);transition:transform 1s var(--ease) .2s}
-.js .rule.in{transform:scaleX(1)}
 .js .ri{overflow:hidden}
 .js .ri img{clip-path:inset(100% 0 0 0);transform:scale(1.15);transition:clip-path 1.2s var(--ease),transform 1.6s var(--ease);transition-delay:var(--dl,0s)}
-.js .ri figcaption{opacity:0;transition:opacity .8s .6s}
 .js .ri.in img{clip-path:inset(0 0 0 0);transform:none}
-.js .ri.in figcaption{opacity:1}
 .js .card .ri.in img{transition:transform 1.2s var(--ease)}
-.js .bars.rv i{transform:scaleY(0);transition:transform 1.4s var(--ease)}
-.js .bars.rv i:nth-child(2){transition-delay:.15s}.js .bars.rv i:nth-child(3){transition-delay:.3s}
-.js .bars.rv.in i{transform:scaleY(1)}
-.js .bars.rv{opacity:1;transform:none}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
   html{scroll-behavior:auto}
-  .marquee .track{animation:none}
-  .statement .w{opacity:1}
 }
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 
-<!-- ===================== 1. HEADER ===================== -->
 <header class="hdr" id="hdr">
   <div class="wrap">
     <span aria-hidden="true"></span>
@@ -436,16 +292,15 @@ footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
       <small>Markup Incorporações apresenta</small>
       <img src="img/logo-horizon-branco.png" alt="Horizon Trade Center" width="160" height="39">
     </a>
-    <a href="#contato" class="nav-cta">Fale com a gente</a>
+    <a href="#contato" class="nav-cta">Receber a tabela</a>
   </div>
 </header>
 
 <main id="topo">
 
-<!-- ===================== 2. HERO ===================== -->
+<!-- ===================== HERO ===================== -->
 <section class="hero">
   <div class="plx" data-plx=".25"><div></div></div>
-  <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap">
     <div class="selo ld" style="--d:.1s"><span class="dot"></span>Praia da Avenida, Maceió · Beira-mar</div>
     <h1><span class="ln"><span>O novo polo corporativo à beira&#8209;mar de Maceió.</span></span><span class="ln"><span>Obra a preço de custo, quitada em 60 meses.</span></span></h1>
@@ -453,113 +308,120 @@ footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
       <div><b><small class="pre">a partir de</small>41 m²</b><span>salas comerciais</span></div>
       <div><b><span data-count="80">80</span>%</b><span>das salas com vista mar</span></div>
     </div>
-    <div class="cta-row ld" style="--d:.95s"><a class="btn" href="#contato">Quero conhecer as salas <span class="ar">→</span></a></div>
+    <div class="cta-row ld" style="--d:.95s">
+      <a class="btn" href="#contato">Quero a tabela de salas <span class="ar">→</span></a>
+    </div>
   </div>
-  <a class="cue" href="#frase" aria-label="Rolar para baixo">Role<i></i></a>
+  <a class="cue" href="#motivos" aria-label="Rolar para baixo">Role<i></i></a>
 </section>
 
-<!-- ===================== FRASE (tela de transição, como no folder) ===================== -->
-<section class="statement" id="frase">
-  <div class="bars rv" aria-hidden="true"><i></i><i></i><i></i></div>
-  <div class="wrap"><p id="frase-txt">Durante muito tempo, horizonte foi sinônimo de distância. Agora, é ponto de chegada.</p></div>
-</section>
-
-<!-- ===================== 3. A CONTA DA SALA PRÓPRIA ===================== -->
-<section class="pad sand" id="conta">
+<!-- ===================== POR QUE O HORIZON ===================== -->
+<section class="pad" id="motivos">
   <div class="wrap">
-    <p class="eyebrow rv">Obra a preço de custo</p>
-    <h2 class="rv" style="max-width:24ch;margin-top:14px">E se o dinheiro do aluguel virasse a sua sala de frente para o mar?</h2>
-    <div class="conta-grid">
-      <div class="compare rv">
-        <div style="background:var(--paper)">
-          <div class="ico">∞</div>
-          <h3>Aluguel</h3>
-          <p>Sai todo mês e nunca vira patrimônio.</p>
-        </div>
-        <div class="win">
-          <div class="ico" data-count="60">60</div>
-          <h3>No Horizon</h3>
-          <p>Mensais a partir de R$ 3.388,85, mais 10 semestrais. Em 60 meses, sala quitada.</p>
-        </div>
+    <p class="eyebrow rv">Por que o Horizon</p>
+    <h2 class="rv" style="margin-top:14px;max-width:24ch">Sua sala de frente para o mar, sem financiamento bancário.</h2>
+    <div class="motivos">
+      <div class="rv">
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 34h28M9 34V16l11-8 11 8v18M16 34v-9h8v9"/></svg>
+        <h3>Preço de custo</h3>
+        <p>Você paga o custo real da obra, sem a margem de lançamento. m² de <b>R$ 10,1 mil a R$ 14,6 mil</b>.</p>
       </div>
-      <div class="m2 rv" style="--dl:.15s">
-        <div class="big"><span style="white-space:nowrap">R$ 10,1 mil</span> <span style="white-space:nowrap">a R$ 14,6 mil</span><small>por m²</small></div>
-        <p>Abaixo dos empresariais da orla. <span class="tbc">[validar comparativo antes de publicar]</span></p>
-        <p class="small mt">Valores de referência. O preço final depende do custo efetivo da obra.</p>
-        <div class="cta-row" style="margin-top:26px"><a class="btn ghost" href="#contato">Ver os números da minha sala <span class="ar">→</span></a></div>
+      <div class="rv" style="--dl:.08s">
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="6" y="9" width="28" height="25" rx="1"/><path d="M6 16h28M13 5v7M27 5v7M14 25l4 4 8-8"/></svg>
+        <h3>Quitada em 60 meses</h3>
+        <p>Mensais a partir de <b data-live="mens">R$ 3.595,23</b>, mais 10 semestrais. Nada para financiar nas chaves.</p>
+      </div>
+      <div class="rv" style="--dl:.16s">
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M4 26c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3M4 32c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3M20 18a6 6 0 1 0 0-12"/></svg>
+        <h3>Vista mar</h3>
+        <p><b>80% das salas</b> de frente para o mar da Praia da Avenida.</p>
+      </div>
+      <div class="rv" style="--dl:.24s">
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M20 35s11-10 11-19a11 11 0 0 0-22 0c0 9 11 19 11 19z"/><circle cx="20" cy="16" r="4"/></svg>
+        <h3>Perto de tudo</h3>
+        <p>Perto dos tribunais, órgãos públicos e hospitais. Ideal para <b>direito e saúde</b>.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== 4. GALERIA ===================== -->
-<section style="padding:clamp(80px,10vw,120px) 0 clamp(56px,7vw,90px)" id="galeria">
+<!-- ===================== SALAS ===================== -->
+<section class="pad sand" id="salas" style="padding-top:clamp(64px,8vw,100px)">
+  <div class="wrap">
+    <p class="eyebrow rv">Salas disponíveis</p>
+    <h2 class="rv" style="margin-top:14px;max-width:22ch">Escolha a sala ideal para o seu negócio</h2>
+    <div class="cards">
+      <a class="card rv" href="#contato">
+        <div class="ri"><img src="img/sala-tipo07b.jpg" alt="Sala frontal com vista mar" loading="lazy"></div>
+        <div class="bd">
+          <h3>Frontal vista mar</h3>
+          <div class="meta"><span>75,72 m²</span><span>3 vagas</span></div>
+          <p>As mais procuradas.</p>
+          <span class="go">Ver valores →</span>
+        </div>
+      </a>
+      <a class="card rv" href="#contato" style="--dl:.1s">
+        <div class="ri" style="--dl:.1s"><img src="img/sala-tipo08b.jpg" alt="Sala de cobertura" loading="lazy"></div>
+        <div class="bd">
+          <h3>Cobertura</h3>
+          <div class="meta"><span>58,30 a 96,25 m²</span><span>4 vagas</span></div>
+          <p>O ponto mais alto do projeto.</p>
+          <span class="go">Ver valores →</span>
+        </div>
+      </a>
+      <a class="card rv" href="#contato" style="--dl:.2s">
+        <div class="ri" style="--dl:.2s"><img src="img/sala-tipo18b.jpg" alt="Sala de 53 a 62 m²" loading="lazy"></div>
+        <div class="bd">
+          <h3>Salas de 53 a 62 m²</h3>
+          <div class="meta"><span>53,58 a 61,62 m²</span></div>
+          <p>Espaço para equipe, consultório ou clínica.</p>
+          <span class="go">Ver valores →</span>
+        </div>
+      </a>
+      <a class="card rv" href="#contato" style="--dl:.3s">
+        <div class="ri" style="--dl:.3s"><img src="img/sala-tipo05b.jpg" alt="Sala compacta" loading="lazy"></div>
+        <div class="bd">
+          <h3>Compactas</h3>
+          <div class="meta"><span>41,02 a 44,13 m²</span></div>
+          <p>O menor investimento do projeto.</p>
+          <span class="go">Ver valores →</span>
+        </div>
+      </a>
+    </div>
+    <p class="small rv" style="margin-top:18px">Disponibilidade da tabela de 07/12/2026, sujeita a alteração. Imagens ilustrativas.</p>
+  </div>
+</section>
+
+<!-- ===================== GALERIA ===================== -->
+<section style="padding:clamp(72px,9vw,110px) 0 clamp(48px,6vw,80px)" id="galeria">
   <div class="wrap gal-head">
-    <h2 class="rv" style="max-width:22ch">Um projeto autoral, contemporâneo e imponente</h2>
+    <h2 class="rv" style="max-width:22ch">Infraestrutura em escala inédita na região</h2>
     <div class="gal-nav" aria-label="Navegar na galeria">
       <button type="button" data-dir="-1" aria-label="Imagem anterior">←</button>
       <button type="button" data-dir="1" aria-label="Próxima imagem">→</button>
     </div>
   </div>
   <div class="gal" id="gal" tabindex="0" aria-label="Galeria de imagens do Horizon">
-    <figure><img src="img/fachada.jpg" alt="Fachada do Horizon Trade Center ao entardecer" loading="lazy" draggable="false"><figcaption>Fachada</figcaption></figure>
     <figure><img src="img/lobby.jpg" alt="Recepção com pé-direito triplo" loading="lazy" draggable="false"><figcaption>Recepção com pé-direito triplo</figcaption></figure>
-    <figure><img src="img/boulevard.jpg" alt="Boulevard de serviços com vista mar" loading="lazy" draggable="false"><figcaption>Boulevard</figcaption></figure>
-    <figure><img src="img/cafe.jpg" alt="Café do térreo" loading="lazy" draggable="false"><figcaption>Café</figcaption></figure>
-    <figure><img src="img/praca.jpg" alt="Praça com vista mar" loading="lazy" draggable="false"><figcaption>Praça</figcaption></figure>
-    <figure><img src="img/subsolo-verde.jpg" alt="Subsolo verde com jardim" loading="lazy" draggable="false"><figcaption>Subsolo verde</figcaption></figure>
-    <figure><img src="img/rooftop-praca.jpg" alt="Rooftop Garden com vista para o mar" loading="lazy" draggable="false"><figcaption>Rooftop Garden</figcaption></figure>
-    <figure><img src="img/restaurante.jpg" alt="Restaurante com vista panorâmica" loading="lazy" draggable="false"><figcaption>Restaurante</figcaption></figure>
+    <figure><img src="img/rooftop-praca.jpg" alt="Rooftop Garden com vista para o mar" loading="lazy" draggable="false"><figcaption>Rooftop Garden com vista mar</figcaption></figure>
+    <figure><img src="img/restaurante.jpg" alt="Restaurante panorâmico" loading="lazy" draggable="false"><figcaption>Restaurante panorâmico</figcaption></figure>
     <figure><img src="img/auditorio.jpg" alt="Auditório e espaço multiuso" loading="lazy" draggable="false"><figcaption>Auditório</figcaption></figure>
+    <figure><img src="img/boulevard.jpg" alt="Boulevard de serviços com vista mar" loading="lazy" draggable="false"><figcaption>Boulevard com café e lojas</figcaption></figure>
+    <figure><img src="img/subsolo-verde.jpg" alt="Subsolo verde" loading="lazy" draggable="false"><figcaption>2 a 4 vagas por sala + 110 para visitantes</figcaption></figure>
     <figure><img src="img/espaco-zen.jpg" alt="Espaço Zen no rooftop" loading="lazy" draggable="false"><figcaption>Espaço Zen</figcaption></figure>
-    <figure><img src="img/sala-tipo08b.jpg" alt="Sala comercial com vista mar" loading="lazy" draggable="false"><figcaption>Salas</figcaption></figure>
   </div>
   <div class="gal-bar"><div class="track"><div class="fill" id="gal-fill"></div></div><span>Arraste para ver mais</span></div>
 </section>
 
-<!-- ===================== 5. VÍDEO ===================== -->
-<section class="video" id="video">
-  <div class="plx" data-plx=".18"></div>
-  <div class="wrap">
-    <h2 class="rv">Conheça o Horizon Trade Center</h2>
-    <!-- DEV: colocar o link de embed do vídeo institucional em data-video (ex.: https://www.youtube.com/embed/ID?autoplay=1) -->
-    <button class="play rv" id="play" data-video="" aria-label="Assistir ao vídeo do Horizon Trade Center" style="--dl:.15s">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg>
-    </button>
-    <span class="play-label">Assistir</span>
-  </div>
-</section>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Vídeo do Horizon Trade Center">
-  <div class="box" id="modal-box"><button class="x" id="modal-x" aria-label="Fechar vídeo">×</button></div>
-</div>
-
-<!-- ===================== 6. O NOVO MOMENTO DA PRAIA DA AVENIDA ===================== -->
-<section class="momento dark" id="regiao">
-  <div class="ph" role="img" aria-label="Vista aérea noturna da orla de Maceió com o Horizon"><div class="plx" data-plx=".15"></div></div>
-  <div class="tx">
-    <p class="eyebrow rv">Praia da Avenida</p>
-    <h2 class="rv" style="margin-top:14px">Quando o cenário muda, quem se antecipa ocupa o melhor lugar.</h2>
-    <div class="rule"></div>
-    <p class="lead rv">A orla que marcou o início da relação de Maceió com o mar vive um novo momento. O Horizon chega para ser o polo corporativo dessa transformação.</p>
-    <ol class="steps">
-      <li class="rv"><span>Novo Centro Administrativo da Prefeitura</span></li>
-      <li class="rv" style="--dl:.08s"><span>Reurbanização da orla</span></li>
-      <li class="rv" style="--dl:.16s"><span>Eixo direto com o litoral sul</span></li>
-      <li class="rv" style="--dl:.24s"><span>Região voltando ao mapa corporativo <span class="tbc">[validar]</span></span></li>
-    </ol>
-    <div class="cta-row"><a class="btn" href="#contato">Quero chegar antes <span class="ar">→</span></a></div>
-  </div>
-</section>
-
-<!-- ===================== 7. LOCALIZAÇÃO ===================== -->
-<section class="pad" id="localizacao">
+<!-- ===================== LOCALIZAÇÃO ===================== -->
+<section class="pad sand" id="localizacao">
   <div class="wrap">
     <div class="loc-top">
       <div>
-        <div class="selo light rv"><span class="dot"></span>Beira-mar</div>
-        <h2 class="rv">Onde grandes decisões ganham perspectiva.</h2>
+        <p class="eyebrow rv">Localização</p>
+        <h2 class="rv" style="margin-top:14px">Onde grandes decisões ganham perspectiva.</h2>
       </div>
-      <p class="lead rv">De frente para o mar, perto dos tribunais, dos órgãos públicos e dos hospitais. Longe do trânsito do litoral norte.</p>
+      <p class="lead rv">Na Praia da Avenida, de frente para o mar, perto dos tribunais, dos órgãos públicos e dos hospitais.</p>
     </div>
   </div>
   <div class="wrap" style="max-width:1440px">
@@ -581,269 +443,66 @@ footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
     <div class="blocos">
       <div class="rv"><b><span data-count="8">8</span> min</b><span>da Ponta Verde</span></div>
       <div class="rv" style="--dl:.08s"><b><span data-count="10">10</span> min</b><span>da Barra Nova</span></div>
-      <div class="rv" style="--dl:.16s"><b><span data-count="80">80</span>%</b><span>das salas com vista mar</span></div>
-      <div class="rv" style="--dl:.24s"><b>Ao lado</b><span>do Novo Centro Administrativo</span></div>
-    </div>
-    <div class="perto rv">
-      <span>Tribunal de Justiça</span><span>TRT</span><span>Fórum</span><span>Cartórios</span><span>Procuradoria-Geral</span><span>Hospital Sanatório</span><span>Santa Casa</span><span>Caixa</span>
+      <div class="rv" style="--dl:.16s"><b>Tribunais e hospitais</b><span>TJ, TRT, Fórum, Sanatório e Santa Casa por perto</span></div>
     </div>
   </div>
 </section>
 
-<!-- ===================== 8. TÉRREO E BOULEVARD ===================== -->
-<section class="pad sand" id="terreo">
-  <div class="wrap terreo">
-    <div class="terreo-imgs">
-      <div class="ri"><img src="img/lobby.jpg" alt="Recepção com pé-direito triplo" loading="lazy"></div>
-      <div class="ri" style="--dl:.15s"><img src="img/praca-boulevard.jpg" alt="Praça e boulevard de serviços" loading="lazy"></div>
-      <div class="ri" style="--dl:.3s"><img src="img/cafe-externo.jpg" alt="Café com mesas externas e vista mar" loading="lazy"></div>
-    </div>
-    <div>
-      <p class="eyebrow rv">Térreo e boulevard</p>
-      <h2 class="rv" style="margin-top:14px">Mais do que passagem, ponto de encontro.</h2>
-      <div class="rule"></div>
-      <p class="lead rv">Recepção com pé-direito triplo, boulevard com vista mar e praça. Lojas previstas: café, restaurante, academia, minimarket e centro de beleza.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== 9. SALAS ===================== -->
-<section class="pad" id="salas">
-  <div class="wrap">
-    <div class="salas-head">
-      <div>
-        <p class="eyebrow rv">Áreas privativas</p>
-        <h2 class="rv" style="margin-top:14px;max-width:20ch">Espaços que se adaptam ao seu negócio</h2>
-      </div>
-      <p class="lead rv" style="max-width:40ch">Plantas flexíveis para escritório, consultório ou clínica.</p>
-    </div>
-
-    <div class="cards">
-      <article class="card rv">
-        <div class="ri"><img src="img/sala-tipo07b.jpg" alt="Sala Frontal Tipo 07 com vista mar" loading="lazy"></div>
-        <div class="bd">
-          <span class="tipo">Tipo 07</span>
-          <h3>Sala Frontal</h3>
-          <div class="meta"><span>75,72 m²</span><span>Vista mar</span><span>3 vagas</span></div>
-          <p>As mais procuradas. <span class="flag">Últimas unidades.</span></p>
-        </div>
-      </article>
-      <article class="card rv" style="--dl:.1s">
-        <div class="ri" style="--dl:.1s"><img src="img/sala-tipo08b.jpg" alt="Sala de cobertura" loading="lazy"></div>
-        <div class="bd">
-          <span class="tipo">Último pavimento</span>
-          <h3>Salas de Cobertura</h3>
-          <div class="meta"><span>58,30 a 96,25 m²</span><span>4 vagas</span></div>
-          <p>O ponto mais alto do projeto.</p>
-        </div>
-      </article>
-      <article class="card rv" style="--dl:.2s">
-        <div class="ri" style="--dl:.2s"><img src="img/sala-tipo05b.jpg" alt="Sala Lateral Pontal da Barra Tipo 05" loading="lazy"></div>
-        <div class="bd">
-          <span class="tipo">Tipo 05</span>
-          <h3>Sala Lateral Pontal da Barra</h3>
-          <div class="meta"><span>53,27 m²</span><span>2 vagas</span></div>
-          <p>Vista para o Pontal.</p>
-        </div>
-      </article>
-      <article class="card rv" style="--dl:.3s">
-        <div class="ri" style="--dl:.3s"><img src="img/sala-tipo18b.jpg" alt="Sala Lateral Porto Tipo 18" loading="lazy"></div>
-        <div class="bd">
-          <span class="tipo">Tipo 18</span>
-          <h3>Sala Lateral Porto</h3>
-          <div class="meta"><span>53,65 m²</span><span>2 vagas</span></div>
-          <p>Vista para o Porto.</p>
-        </div>
-      </article>
-    </div>
-
-    <div class="ficha rv">
-      <div>
-        <p class="eyebrow">Ficha técnica</p>
-        <div class="cta-row" style="margin-top:24px"><a class="btn" href="#contato">Ver salas disponíveis <span class="ar">→</span></a></div>
-      </div>
-      <div>
-        <dl>
-          <dt>Endereço</dt><dd>Av. Assis Chateaubriand, Praia da Avenida, Maceió/AL · CEP 57020-755</dd>
-          <dt>Vagas</dt><dd>Rotativas: 2 nas laterais, 3 nas frontais e 4 nas coberturas</dd>
-          <dt>Entrega</dt><dd>Prevista para junho de 2032</dd>
-          <dt>Projeto</dt><dd>Arquitetura Mariano Teixeira · Paisagismo Tatiane Macedo · Interiores Nara Teixeira · Construção Plano A Engenharia</dd>
-        </dl>
-        <p class="small" style="margin-top:20px">Tabela de pré-lançamento consultada em 28/11/2026, com reajuste mensal pelo INCC-DI. Sujeito a disponibilidade.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== 11. ROOFTOP GARDEN ===================== -->
-<section id="rooftop">
-  <div class="roof">
-    <div class="plx" data-plx=".2"></div>
-    <div class="bars rv" aria-hidden="true"><i></i><i></i><i></i></div>
-    <div class="wrap"><div>
-      <p class="eyebrow rv" style="color:var(--bronze-l)">Rooftop Garden</p>
-      <h2 class="rv" style="margin-top:14px">Onde o dia desacelera e as ideias avançam.</h2>
-      <p class="rv" style="--dl:.1s">Restaurante panorâmico, auditório, Espaço Zen, Garden Terrace e heliponto, com vista permanente para o mar.</p>
-    </div></div>
-  </div>
-  <div class="roof-tiles">
-    <figure class="ri"><img src="img/restaurante.jpg" alt="Restaurante com vista panorâmica" loading="lazy"><figcaption>Restaurante panorâmico</figcaption></figure>
-    <figure class="ri" style="--dl:.1s"><img src="img/auditorio.jpg" alt="Auditório e espaço multiuso" loading="lazy"><figcaption>Auditório e espaço multiuso</figcaption></figure>
-    <figure class="ri" style="--dl:.2s"><img src="img/espaco-zen-pano.jpg" alt="Espaço Zen com vista mar" loading="lazy"><figcaption>Espaço Zen</figcaption></figure>
-    <figure class="ri" style="--dl:.3s"><img src="img/rooftop-terraco.jpg" alt="Garden Terrace" loading="lazy"><figcaption>Garden Terrace</figcaption></figure>
-  </div>
-</section>
-
-<!-- ===================== 12. INFRAESTRUTURA ===================== -->
-<section class="pad dark" id="infra">
-  <div class="wrap">
-    <h2 class="rv" style="max-width:22ch">Infraestrutura em escala inédita na região</h2>
-    <div class="chips rv" role="group" aria-label="Filtrar infraestrutura">
-      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
-      <button type="button" data-f="est" aria-pressed="false">Estacionamento</button>
-      <button type="button" data-f="seg" aria-pressed="false">Segurança</button>
-      <button type="button" data-f="serv" aria-pressed="false">Serviços</button>
-      <button type="button" data-f="tec" aria-pressed="false">Tecnologia</button>
-    </div>
-    <ul class="infra" id="infra-list">
-      <li data-c="est"><small>Estacionamento</small>2 a 4 vagas rotativas por sala</li>
-      <li data-c="est"><small>Estacionamento</small>110 vagas exclusivas para visitantes</li>
-      <li data-c="est"><small>Estacionamento</small>Vagas com disponibilidade em tempo real</li>
-      <li data-c="est"><small>Estacionamento</small>Vagas para idosos e PCD</li>
-      <li data-c="est"><small>Estacionamento</small>Motos e bicicletário</li>
-      <li data-c="est"><small>Estacionamento</small>Recarga para carro elétrico</li>
-      <li data-c="est"><small>Estacionamento</small>Lavagem de veículos via concierge</li>
-      <li data-c="seg"><small>Segurança</small>Portaria 24h</li>
-      <li data-c="seg"><small>Segurança</small>Reconhecimento facial ou QR Code</li>
-      <li data-c="seg"><small>Segurança</small>Cancelas com leitura de placa</li>
-      <li data-c="seg"><small>Segurança</small>CFTV com analíticos de IA</li>
-      <li data-c="seg"><small>Segurança</small>Catracas acessíveis no lobby</li>
-      <li data-c="serv"><small>Serviços</small>Sala de reunião para 10 pessoas</li>
-      <li data-c="serv"><small>Serviços</small>Minimarket</li>
-      <li data-c="serv"><small>Serviços</small>Lockers</li>
-      <li data-c="serv"><small>Serviços</small>Espaço delivery</li>
-      <li data-c="serv"><small>Serviços</small>Doca para grandes volumes</li>
-      <li data-c="serv"><small>Serviços</small>Concierge digital</li>
-      <li data-c="tec"><small>Tecnologia</small>6 elevadores, 1 para maca</li>
-      <li data-c="tec"><small>Tecnologia</small>Gerador full</li>
-      <li data-c="tec"><small>Tecnologia</small>Fibra óptica em todas as salas</li>
-      <li data-c="tec"><small>Tecnologia</small>Wi-Fi nas áreas comuns</li>
-    </ul>
-    <div class="cta-row"><a class="btn" href="#contato">Quero conhecer o projeto <span class="ar">→</span></a></div>
-  </div>
-</section>
-<div class="marquee" aria-hidden="true">
-  <div class="track">
-    <span>ROOFTOP GARDEN · AUDITÓRIO · RESTAURANTE · HELIPONTO · BOULEVARD · ESPAÇO ZEN · 110 VAGAS DE VISITANTES · </span>
-    <span>ROOFTOP GARDEN · AUDITÓRIO · RESTAURANTE · HELIPONTO · BOULEVARD · ESPAÇO ZEN · 110 VAGAS DE VISITANTES · </span>
-  </div>
-</div>
-
-<!-- ===================== 13. SUSTENTABILIDADE ===================== -->
-<section class="sust sand" id="sustentabilidade">
-  <div class="ph" role="img" aria-label="Floresta vista de cima"><div class="plx" data-plx=".15"></div></div>
-  <div class="tx">
-    <p class="eyebrow rv">Sustentabilidade</p>
-    <h2 class="rv" style="margin-top:14px">Pensado para o presente, preparado para o futuro.</h2>
-    <div class="rule"></div>
-    <p class="lead rv">Menos custo de condomínio, mais qualidade no dia a dia.</p>
-    <div class="selos rv">
-      <div><b>EDGE<sup>®</sup></b><p>Eficiência em energia, água e materiais (IFC, Banco Mundial).</p></div>
-      <div><b>Fitwel<sup>®</sup></b><p>Saúde e bem-estar no ambiente de trabalho.</p></div>
-    </div>
-    <ul class="tres rv">
-      <li>Energia solar</li><li>Fachada e subsolo verdes</li><li>Captação de água da chuva</li>
-    </ul>
-    <p class="small" style="margin-top:16px">Certificações em andamento.</p>
-  </div>
-</section>
-
-<!-- ===================== 14. PAGAMENTO ===================== -->
+<!-- ===================== PAGAMENTO ===================== -->
 <section class="pad dark" id="pagamento">
   <div class="wrap">
-    <p class="eyebrow rv">Pagamento</p>
+    <p class="eyebrow rv">Como funciona</p>
     <h2 class="rv" style="margin-top:14px">Preço de custo, quitado em 60 meses.</h2>
-    <p class="lead rv mt">Sem saldo para financiar nas chaves.</p>
-
     <div class="pay4">
-      <div class="rv"><b data-money="3388.85">R$ 3.388,85</b><span>mensais a partir de, mais 10 semestrais</span></div>
-      <div class="rv" style="--dl:.08s"><b><span data-count="60">60</span> meses</b><span>após o fechamento do grupo</span></div>
-      <div class="rv" style="--dl:.16s"><b><span data-count="0">0</span>%</b><span>financiado nas chaves</span></div>
-      <div class="rv" style="--dl:.24s"><b><span data-count="75">75</span>%</b><span>comercializado fecha o grupo</span></div>
+      <div class="rv"><b data-live="mens">R$ 3.595,23</b><span>mensais a partir de, mais 10 semestrais</span></div>
+      <div class="rv" style="--dl:.08s"><b><span data-count="60">60</span> meses</b><span>para quitar, após o fechamento do grupo</span></div>
+      <div class="rv" style="--dl:.16s"><b>0%</b><span>financiado nas chaves</span></div>
+      <div class="rv" style="--dl:.24s"><b>Até 5x</b><span>na taxa de adesão</span></div>
     </div>
-
     <div class="etapas">
-      <div class="rv"><h3>Adesão</h3><p>Você entra no grupo e garante a sala. Taxa em até 5x.</p></div>
+      <div class="rv"><h3>Adesão</h3><p>Você entra no grupo e garante a sala.</p></div>
       <div class="rv" style="--dl:.15s"><h3>Durante a obra</h3><p>Parcelas a preço de custo, com acompanhamento dos condôminos.</p></div>
       <div class="rv" style="--dl:.3s"><h3>Fim do prazo</h3><p>Sala quitada, sem financiamento bancário.</p></div>
     </div>
-
-    <div class="tabela rv">
-      <table>
-        <caption>Exemplos: a sala disponível de menor valor em cada faixa</caption>
-        <thead><tr><th>Sala</th><th>Adesão (até 5x)</th><th>60 mensais</th><th>10 semestrais</th><th>Valor total</th></tr></thead>
-        <tbody>
-          <tr><td>41,33 m²</td><td>R$ 33.888,51</td><td class="v">R$ 3.388,85</td><td>R$ 18.073,88</td><td>R$ 417.958,27</td></tr>
-          <tr><td>53,58 m²</td><td>R$ 63.412,82</td><td class="v">R$ 4.755,96</td><td>R$ 25.365,14</td><td>R$ 602.421,76</td></tr>
-          <tr><td>61,62 m²</td><td>R$ 50.525,28</td><td class="v">R$ 5.052,53</td><td>R$ 26.946,83</td><td>R$ 623.145,13</td></tr>
-          <tr><td>75,72 m² · frontal</td><td>R$ 130.508,51</td><td class="v">R$ 6.525,42</td><td>R$ 34.802,28</td><td>R$ 870.056,72</td></tr>
-          <tr><td>92,04 m² · cobertura</td><td>R$ 95.600,83</td><td class="v">R$ 9.560,08</td><td>R$ 50.987,13</td><td>R$ 1.179.076,95</td></tr>
-        </tbody>
-      </table>
-      <p class="small" style="margin-top:14px">Tabela de pré-lançamento consultada em 28/11/2026, reajustada mensalmente pelo INCC-DI. As parcelas da obra começam com o fechamento do grupo (75% das unidades comercializadas). Sujeito a disponibilidade.</p>
-    </div>
-    <div class="cta-row"><a class="btn" href="#contato">Quero receber a tabela <span class="ar">→</span></a></div>
+    <div class="cta-row rv"><a class="btn" href="#contato">Quero ver os valores da minha sala <span class="ar">→</span></a></div>
+    <p class="small" style="margin-top:22px">Valores da tabela de pré-lançamento, reajustados mensalmente pelo INCC-DI. As parcelas da obra começam com o fechamento do grupo (75% das unidades comercializadas). Sujeito a disponibilidade.</p>
   </div>
 </section>
 
-<!-- ===================== 15. INCORPORADORA ===================== -->
-<section class="pad" id="markup">
-  <div class="wrap inc">
-    <div>
-      <p class="eyebrow rv">Incorporadora</p>
-      <h2 class="rv" style="margin-top:14px">Credibilidade que se constrói</h2>
-      <div class="rule"></div>
-      <p class="lead rv">Há mais de uma década, a Markup chega aos vetores de crescimento de Maceió antes que eles se tornem óbvios. No Horizon, os futuros proprietários participam do projeto desde a origem.</p>
-    </div>
-    <div>
-      <ul class="port">
-        <li class="rv">Salsa Home Resort <span>Guaxuma</span></li>
-        <li class="rv" style="--dl:.08s">UP! Studios Smart Living <span>Jatiúca</span></li>
-        <li class="rv on" style="--dl:.16s">Horizon Trade Center <span>Praia da Avenida</span></li>
-      </ul>
-      <div class="constr rv" style="--dl:.24s">
-        <img src="img/logo-planoa-branco.png" alt="Plano A Engenharia" loading="lazy">
-        <p>Construção Plano A Engenharia: 30 anos de obras de excelência.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- ===================== CREDIBILIDADE ===================== -->
+<div class="cred">
+  <div class="rv"><small>Realização e incorporação</small><b>Markup</b></div>
+  <div class="rv" style="--dl:.08s"><small>Construção</small><b>Plano A Engenharia</b></div>
+  <div class="rv" style="--dl:.16s"><small>Projeto</small><b>Mariano Teixeira</b></div>
+  <div class="rv" style="--dl:.24s"><small>Entrega prevista</small><b>Junho de 2032</b></div>
+</div>
 
-<!-- ===================== 16. FAQ ===================== -->
-<section class="pad sand" id="faq">
+<!-- ===================== FAQ ===================== -->
+<section class="pad" id="faq" style="padding-top:clamp(64px,8vw,100px)">
   <div class="wrap">
-    <h2 class="rv" style="text-align:center">Perguntas frequentes</h2>
+    <h2 class="rv center">Perguntas frequentes</h2>
     <div class="faq rv">
-      <details><summary>Onde fica o Horizon?</summary><div class="ans"><p>Na Praia da Avenida, à beira-mar, perto do Novo Centro Administrativo, do TJ, do TRT e dos hospitais do centro.</p></div></details>
-      <details><summary>Quais são os tamanhos das salas?</summary><div class="ans"><p>De 41 a 111 m², com personalização total da planta.</p></div></details>
       <details><summary>O que é obra a preço de custo?</summary><div class="ans"><p>Os compradores formam um grupo e pagam o custo real da construção, sem a margem de lançamento convencional. Por isso o m² fica abaixo do mercado.</p></div></details>
-      <details><summary>Preciso financiar nas chaves?</summary><div class="ans"><p>Não. O pagamento acontece em até 60 meses após o fechamento do grupo, e no fim do prazo a sala está quitada.</p></div></details>
-      <details><summary>Qual o valor da parcela?</summary><div class="ans"><p>As mensais começam em R$ 3.388,85, conforme o tipo de sala. Há também 10 semestrais e a taxa de adesão, em até 5 vezes.</p></div></details>
-      <details><summary>Quantas vagas cada sala tem?</summary><div class="ans"><p>De 2 a 4 vagas rotativas, além de 110 vagas exclusivas para visitantes.</p></div></details>
-      <details><summary>Serve para consultório?</summary><div class="ans"><p>Sim. As salas são flexíveis, há elevador para maca e o prédio fica perto dos hospitais do centro.</p></div></details>
+      <details><summary>Qual o valor da parcela?</summary><div class="ans"><p>As mensais começam em <span data-live="mens">R$ 3.595,23</span>, conforme a sala. Há também 10 semestrais e a taxa de adesão, em até 5 vezes. Preencha o formulário para receber os valores de cada sala.</p></div></details>
+      <details><summary>Preciso financiar nas chaves?</summary><div class="ans"><p>Não. Em até 60 meses após o fechamento do grupo a sala está quitada.</p></div></details>
+      <details><summary>Serve para consultório ou clínica?</summary><div class="ans"><p>Sim. As plantas são flexíveis, há elevador para maca e o prédio fica perto dos hospitais do centro.</p></div></details>
       <details><summary>Posso comprar para investir?</summary><div class="ans"><p>Sim. As salas podem ser alugadas para profissionais e empresas da região.</p></div></details>
-      <details><summary>Quando fica pronto?</summary><div class="ans"><p>Entrega prevista para junho de 2032.</p></div></details>
-      <details><summary>As salas têm vista mar?</summary><div class="ans"><p>80% delas. As demais aproveitam o mar no rooftop.</p></div></details>
+      <details><summary>Onde fica e quando fica pronto?</summary><div class="ans"><p>Na Av. Assis Chateaubriand, Praia da Avenida, Maceió. Entrega prevista para junho de 2032.</p></div></details>
     </div>
   </div>
 </section>
 
-<!-- ===================== 17. FORMULÁRIO ===================== -->
+<!-- ===================== FORMULÁRIO ===================== -->
 <section class="contato dark" id="contato">
-  <div class="ph" role="img" aria-label="Executivo olhando o mar pela janela"><div class="plx" data-plx=".12"></div></div>
+  <div class="ph" role="img" aria-label="Executivo olhando o mar pela janela"></div>
   <div class="fm">
-    <h2 class="rv">Fale com um especialista do Horizon</h2>
-    <p class="rv mt">Receba a tabela de salas disponíveis.</p>
+    <h2 class="rv">Receba a tabela de salas disponíveis</h2>
+    <p class="lead rv">Um especialista do Horizon envia pelo WhatsApp:</p>
+    <ul class="ganha rv">
+      <li>Salas disponíveis e valores atualizados</li>
+      <li>Simulação de parcelas para a sua sala</li>
+      <li>Plantas e condições do grupo</li>
+    </ul>
 
     <!-- DEV: ligar o envio ao CRM (Kommo) / webhook. Hoje o formulário valida, dispara o evento no dataLayer e mostra a tela de sucesso. -->
     <form id="form" novalidate>
@@ -868,7 +527,7 @@ footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
         </div>
       </fieldset>
       <fieldset data-req>
-        <legend>As salas começam em R$ 417.958,27. Esse investimento está no seu perfil?</legend>
+        <legend>As salas começam em <span data-live="total">R$ 443.412,19</span>. Esse investimento está no seu perfil?</legend>
         <div class="opts">
           <label><input type="radio" name="perfil" value="Sim"><span>Sim</span></label>
           <label><input type="radio" name="perfil" value="Quero entender as condições"><span>Quero entender as condições</span></label>
@@ -879,6 +538,7 @@ footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
       <label class="chk" id="chk-wrap"><input type="checkbox" id="lgpd" name="lgpd"> <span>Concordo com a <a href="#" target="_blank" rel="noopener">Política de Privacidade</a>. <span class="tbc">[link]</span></span></label>
 
       <button class="btn" type="submit">Quero a tabela de salas <span class="ar">→</span></button>
+      <p class="seguro">Seus dados ficam só com a equipe do Horizon.</p>
     </form>
 
     <div class="ok" id="ok" role="status" aria-live="polite">
@@ -892,33 +552,24 @@ footer{background:#161514;color:#A9A198;padding:72px 0 40px;font-size:15px}
 
 </main>
 
-<!-- ===================== 18. RODAPÉ ===================== -->
 <footer>
   <div class="wrap">
-    <div class="ft-top">
-      <div>
-        <img class="lg" src="img/logo-markup-branco.png" alt="Markup Incorporações" loading="lazy">
-        <p>Markup Incorporações · Av. Doutor Antônio Gouveia, 61, sala 307, Edf. Ocean Tower · Maceió/AL · CEP 57030-170</p>
-      </div>
-      <ul class="ft-links">
-        <li><a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="tel:+5582982294001">Telefone (82) 98229-4001</a></li>
-        <li><a href="mailto:markupinc@markupinc.com">markupinc@markupinc.com</a></li>
-        <li><a href="#" target="_blank" rel="noopener">Instagram <span class="tbc">[link]</span></a></li>
-        <li><a href="#" target="_blank" rel="noopener">Site <span class="tbc">[link]</span></a></li>
-      </ul>
-      <div class="ft-cred">
-        <p><b>Realização e incorporação:</b> Markup</p>
-        <p><b>Construção:</b> Plano A Engenharia</p>
-        <p><b>Projeto arquitetônico:</b> Mariano Teixeira</p>
-      </div>
+    <div class="ft">
+      <img src="img/logo-markup-branco.png" alt="Markup Incorporações" loading="lazy">
+      <span>Av. Doutor Antônio Gouveia, 61, sala 307 · Maceió/AL</span>
+      <a href="tel:+5582982294001">(82) 98229-4001</a>
     </div>
-    <p class="legal">Atendendo à Lei 8.078/90, as imagens deste material são meramente ilustrativas e podem ter alterações de cores, materiais e tonalidades. Móveis e equipamentos não estão incluídos. Valores e condições sujeitos a alteração. Certificações EDGE e Fitwel em processo. CNPJ <span class="tbc">[X]</span>.</p>
+    <p class="legal">Atendendo à Lei 8.078/90, as imagens são meramente ilustrativas e podem ter alterações de cores, materiais e tonalidades. Móveis e equipamentos não estão incluídos. Valores, condições e disponibilidade sujeitos a alteração. Certificações EDGE e Fitwel em processo. Projeto arquitetônico: Mariano Teixeira · Construção: Plano A Engenharia · Realização e incorporação: Markup. CNPJ <span class="tbc">[X]</span>.</p>
   </div>
 </footer>
 
+<!-- barra fixa de conversão no celular -->
+<div class="bar" id="bar">
+  <a class="btn" href="#contato">Quero a tabela de salas</a>
+  <a class="wa-mini js-wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9z"/></svg></a>
+</div>
 <a class="wa js-wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9zm6-7.9c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-10.9 10.9z"/></svg>
 </a>
 
 <script>
@@ -929,45 +580,77 @@ var waLink = 'https://wa.me/' + WHATSAPP_NUMERO + '?text=' + encodeURIComponent(
 document.querySelectorAll('.js-wa, #ok-wa').forEach(function(a){ a.href = waLink; });
 
 var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var hdr = document.getElementById('hdr'), wa = document.getElementById('wa');
+var hdr = document.getElementById('hdr'), wa = document.getElementById('wa'), bar = document.getElementById('bar');
+var contato = document.getElementById('contato');
 
-/* ===== Header: sólido ao rolar, some ao descer, volta ao subir ===== */
+/* ===== Header, botão de WhatsApp e barra fixa ===== */
 var lastY = 0;
 function onScroll(){
-  var y = window.scrollY;
+  var y = window.scrollY, vh = window.innerHeight;
   hdr.classList.toggle('solid', y > 40);
   hdr.classList.toggle('hide', y > 500 && y > lastY + 2);
   if (y < lastY - 2) hdr.classList.remove('hide');
-  wa.classList.toggle('show', y > window.innerHeight * .6);
+  var r = contato.getBoundingClientRect();
+  var noForm = r.top < vh * .7 && r.bottom > 0; // some enquanto o formulário está na tela
+  wa.classList.toggle('show', y > vh * .6 && !noForm);
+  bar.classList.toggle('show', y > vh * .6 && !noForm);
   lastY = y;
 }
 window.addEventListener('scroll', onScroll, {passive:true}); window.addEventListener('load', onScroll); onScroll();
 
+/* ===== Valores ao vivo da tabela do tabe.la (menor valor entre as salas disponíveis) =====
+   Se a API falhar, ficam os valores escritos no HTML (tabela de 07/12/2026). */
+(function(){
+  var API = 'https://api.tabe.la/public/building/markup/horizon';
+  function num(s){ s = String(s == null ? '' : s).trim(); return s.indexOf(',') > -1 ? parseFloat(s.replace(/\./g,'').replace(',','.')) : parseFloat(s); }
+  function brl(n){ return 'R$ ' + n.toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2}); }
+  function load(){
+    fetch(API).then(function(r){ return r.ok ? r.json() : null; }).then(function(h){
+      if (!h || !h.table) return;
+      var t = h.table, cols = {}, rows = {};
+      t.columns.forEach(function(c){ cols[c.id] = c.title; });
+      t.rows.forEach(function(r){ rows[r.id] = {u: r.title}; });
+      t.matrices.forEach(function(m){ if (rows[m.rowId]) rows[m.rowId][cols[m.columnId]] = m.value; });
+      var av = Object.keys(rows).map(function(k){ return rows[k]; }).filter(function(r){
+        return !/LOJA/i.test(r.u) && r['Reserva'] === 'available';
+      });
+      if (!av.length) return;
+      var minMens = Infinity, minTot = Infinity;
+      av.forEach(function(r){
+        var m = num(r['60x Mensais']), tt = num(r['Valor Total']);
+        if (m > 1000 && m < minMens) minMens = m;
+        if (tt > 100000 && tt < minTot) minTot = tt;
+      });
+      if (isFinite(minMens)) document.querySelectorAll('[data-live="mens"]').forEach(function(el){ el.textContent = brl(minMens); });
+      if (isFinite(minTot)) document.querySelectorAll('[data-live="total"]').forEach(function(el){ el.textContent = brl(minTot); });
+    }).catch(function(){});
+  }
+  if ('requestIdleCallback' in window) requestIdleCallback(load, {timeout:3000}); else setTimeout(load, 1500);
+})();
+
 /* ===== Contadores ===== */
-function fmtBR(n, dec){ return n.toLocaleString('pt-BR', {minimumFractionDigits:dec, maximumFractionDigits:dec}); }
 function countUp(el){
   if (el.dataset.done) return; el.dataset.done = 1;
-  var money = el.dataset.money, target = parseFloat(money || el.dataset.count), dec = money ? 2 : 0;
-  if (reduce || target === 0) return;
+  var target = parseFloat(el.dataset.count);
+  if (reduce || !target) return;
   var t0 = null, dur = 1400;
   function step(t){
     if (!t0) t0 = t;
-    var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3), v = target * e;
-    el.textContent = money ? 'R$ ' + fmtBR(v, 2) : fmtBR(Math.round(v), 0);
-    if (p < 1) requestAnimationFrame(step); else el.textContent = money ? 'R$ ' + fmtBR(target, 2) : fmtBR(target, 0);
+    var p = Math.min((t - t0) / dur, 1);
+    el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+    if (p < 1) requestAnimationFrame(step); else el.textContent = target;
   }
   requestAnimationFrame(step);
 }
 
-/* ===== Revelação no scroll (textos, fotos, linhas, mapa, números) ===== */
-var targets = document.querySelectorAll('.rv, .ri, .rule, .map, .etapas > div');
+/* ===== Revelação no scroll ===== */
+var targets = document.querySelectorAll('.rv, .ri, .map, .etapas > div');
 if ('IntersectionObserver' in window && !reduce) {
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(en){
       if (!en.isIntersecting) return;
       en.target.classList.add('in');
-      en.target.querySelectorAll('[data-count],[data-money]').forEach(countUp);
-      if (en.target.matches('[data-count],[data-money]')) countUp(en.target);
+      en.target.querySelectorAll('[data-count]').forEach(countUp);
       io.unobserve(en.target);
     });
   }, {rootMargin:'0px 0px -10% 0px', threshold:.05});
@@ -977,36 +660,22 @@ if ('IntersectionObserver' in window && !reduce) {
   targets.forEach(function(el){ el.classList.add('in'); });
 }
 
-/* ===== Frase: palavras acendem conforme a rolagem ===== */
-var frase = document.getElementById('frase-txt');
-frase.innerHTML = frase.textContent.split(' ').map(function(w){ return '<span class="w">' + w + '</span>'; }).join(' ');
-var words = frase.querySelectorAll('.w');
-
-/* ===== Profundidade nas fotos grandes ===== */
-var plx = [].slice.call(document.querySelectorAll('[data-plx]'));
-var ticking = false;
+/* ===== Profundidade na foto do topo ===== */
+var plx = document.querySelector('[data-plx]'), ticking = false;
 function frame(){
-  var vh = window.innerHeight;
-  if (!reduce) plx.forEach(function(el){
-    var r = el.parentNode.getBoundingClientRect();
-    if (r.bottom < -100 || r.top > vh + 100) return;
-    var room = (el.offsetHeight - r.height) / 2; // folga da camada: nunca mostra borda vazia
-    var off = (r.top + r.height / 2 - vh / 2) * -parseFloat(el.dataset.plx);
-    off = Math.max(-room, Math.min(room, off));
-    el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
-  });
-  var fr = frase.getBoundingClientRect();
-  if (fr.top < vh && fr.bottom > 0) {
-    var p = (vh * .85 - fr.top) / (vh * .55 + fr.height * .4);
-    var lit = Math.round(Math.max(0, Math.min(1, p)) * words.length);
-    words.forEach(function(w, i){ w.classList.toggle('on', reduce || i < lit); });
+  if (!reduce && plx) {
+    var r = plx.parentNode.getBoundingClientRect(), vh = window.innerHeight;
+    if (r.bottom > 0) {
+      var room = (plx.offsetHeight - r.height) / 2;
+      var off = Math.max(-room, Math.min(room, (r.top + r.height / 2 - vh / 2) * -parseFloat(plx.dataset.plx)));
+      plx.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+    }
   }
   ticking = false;
 }
 window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, {passive:true});
-window.addEventListener('resize', frame); frame();
 
-/* ===== Galeria: setas, arrastar com o mouse e barra de progresso ===== */
+/* ===== Galeria: setas, arrastar e barra de progresso ===== */
 var gal = document.getElementById('gal'), fill = document.getElementById('gal-fill');
 function galProg(){ var max = gal.scrollWidth - gal.clientWidth; fill.style.width = Math.max(10, max ? gal.scrollLeft / max * 100 : 100) + '%'; }
 gal.addEventListener('scroll', galProg, {passive:true}); galProg();
@@ -1022,33 +691,6 @@ window.addEventListener('pointermove', function(e){ if (dragX === null) return; 
 window.addEventListener('pointerup', function(){
   if (dragX === null) return; dragX = null;
   if (moved) { var w = gal.querySelector('figure').getBoundingClientRect().width + 14; gal.classList.remove('drag'); gal.scrollTo({left: Math.round(gal.scrollLeft / w) * w, behavior:'smooth'}); }
-});
-
-/* ===== Vídeo em modal ===== */
-var modal = document.getElementById('modal'), box = document.getElementById('modal-box'), play = document.getElementById('play');
-function closeModal(){ modal.classList.remove('on'); setTimeout(function(){ var f = box.querySelector('iframe, p'); if (f) f.remove(); }, 350); play.focus(); }
-play.addEventListener('click', function(){
-  var src = play.dataset.video, el;
-  if (src) { el = document.createElement('iframe'); el.src = src; el.allow = 'autoplay; fullscreen'; el.title = 'Vídeo do Horizon Trade Center'; }
-  else { el = document.createElement('p'); el.textContent = 'Vídeo institucional do Horizon: link a inserir.'; }
-  box.appendChild(el); modal.classList.add('on'); document.getElementById('modal-x').focus();
-});
-document.getElementById('modal-x').addEventListener('click', closeModal);
-modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
-document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('on')) closeModal(); });
-
-/* ===== Filtro de infraestrutura com entrada em sequência ===== */
-var chips = document.querySelectorAll('.chips button');
-chips.forEach(function(c){
-  c.addEventListener('click', function(){
-    chips.forEach(function(x){ x.setAttribute('aria-pressed', x === c); });
-    var f = c.dataset.f, k = 0;
-    document.querySelectorAll('#infra-list li').forEach(function(li){
-      var show = f === 'todos' || li.dataset.c === f;
-      li.hidden = !show; li.classList.remove('pop');
-      if (show) { void li.offsetWidth; li.style.setProperty('--k', k++); li.classList.add('pop'); }
-    });
-  });
 });
 
 /* ===== FAQ abre e fecha com animação ===== */
