@@ -78,11 +78,11 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .selo{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-label);font-weight:500;font-size:13px;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(255,255,255,.45);padding:8px 14px;margin-bottom:26px;background:rgba(0,0,0,.18)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--bronze-l);flex:none;box-shadow:0 0 0 0 rgba(185,151,114,.7);animation:pulse 2.4s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(185,151,114,0)}100%{box-shadow:0 0 0 0 rgba(185,151,114,0)}}
-.hero h1{color:#fff;font-weight:200;font-size:clamp(26px,3.4vw,46px);letter-spacing:.1em;max-width:24ch}
+.hero h1{color:#fff;font-weight:400;font-size:clamp(30px,4.2vw,58px);letter-spacing:.05em;line-height:1.12;max-width:21ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln>span{display:block;transform:translateY(105%);animation:lnup 1.1s var(--ease) forwards}
-.hero h1 .ln:nth-child(2){font-size:.72em;margin-top:.5em;letter-spacing:.14em;color:rgba(255,255,255,.88)}
-.hero h1 .ln:nth-child(2)>span{animation-delay:.14s}
+.hero .sub{margin-top:20px;max-width:40ch;font-size:clamp(18px,1.7vw,22px);line-height:1.45;color:rgba(255,255,255,.9)}
+.hero .sub b{font-weight:500;color:#fff}
 @keyframes lnup{to{transform:none}}
 .ld{opacity:0;transform:translateY(24px);animation:ldup 1s var(--ease) forwards;animation-delay:var(--d,0s)}
 @keyframes ldup{to{opacity:1;transform:none}}
@@ -109,6 +109,19 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .motivos b{font-weight:400;color:var(--text)}
 @media (max-width:1000px){.motivos{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.motivos{grid-template-columns:1fr}}
+
+/* ===== POR QUE AGORA (centro como vetor) ===== */
+.vetor{display:grid;grid-template-columns:5fr 6fr;min-height:640px}
+.vetor .ph{position:relative;overflow:hidden;min-height:380px}
+.vetor .plx2{position:absolute;left:0;right:0;top:-12%;bottom:-12%;background:url(img/cidade-noite.jpg) center/cover;will-change:transform}
+.vetor .tx{padding:clamp(64px,8vw,110px) var(--gut);max-width:680px}
+.vsteps{list-style:none;margin-top:30px;counter-reset:v}
+.vsteps li{counter-increment:v;display:grid;grid-template-columns:52px 1fr;gap:2px 6px;padding:16px 0;border-top:1px solid rgba(185,151,114,.25)}
+.vsteps li::before{content:counter(v,decimal-leading-zero);grid-row:span 2;font-family:var(--f-label);font-size:20px;color:var(--bronze-l);letter-spacing:.1em}
+.vsteps b{font-family:var(--f-label);font-weight:500;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:#fff}
+.vsteps span{font-size:16px;line-height:1.5}
+.vetor .fecho{margin-top:26px;font-size:clamp(17px,1.5vw,19px);color:#fff}
+@media (max-width:900px){.vetor{grid-template-columns:1fr}}
 
 /* ===== SALAS ===== */
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
@@ -293,7 +306,8 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
   <div class="plx" data-plx=".25"><div></div></div>
   <div class="wrap">
     <div class="selo ld" style="--d:.1s"><span class="dot"></span>Praia da Avenida, Maceió · Beira-mar</div>
-    <h1><span class="ln"><span>O novo polo corporativo à beira&#8209;mar de Maceió.</span></span><span class="ln"><span>Obra a preço de custo, quitada em 60 meses.</span></span></h1>
+    <h1><span class="ln"><span>O novo polo corporativo à beira&#8209;mar de Maceió.</span></span></h1>
+    <p class="sub ld" style="--d:.45s">Obra a preço de custo, <b>quitada em 60 meses</b>.</p>
     <div class="stats ld" style="--d:.75s">
       <div><b><small class="pre">a partir de</small>41 m²</b><span>salas comerciais</span></div>
       <div><b><span data-count="80">80</span>%</b><span>das salas com vista mar</span></div>
@@ -309,7 +323,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
 <section class="pad" id="motivos">
   <div class="wrap">
     <p class="eyebrow rv">Por que o Horizon</p>
-    <h2 class="rv" style="margin-top:14px;max-width:24ch">Sua sala de frente para o mar, sem financiamento bancário.</h2>
+    <h2 class="rv" style="margin-top:14px;max-width:24ch">Troque o aluguel por uma sala própria de frente para o mar.</h2>
     <div class="motivos">
       <div class="rv">
         <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 34h28M9 34V16l11-8 11 8v18M16 34v-9h8v9"/></svg>
@@ -332,6 +346,23 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
         <p>Perto dos tribunais, órgãos públicos e hospitais. Ideal para <b>direito e saúde</b>.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ===================== POR QUE AGORA: O CENTRO COMO VETOR (texto do folder, pág. 5) ===================== -->
+<section class="vetor dark" id="vetor">
+  <div class="ph" role="img" aria-label="Vista aérea noturna da orla de Maceió com o Horizon"><div class="plx2" data-plx=".15"></div></div>
+  <div class="tx">
+    <p class="eyebrow rv">Por que agora</p>
+    <h2 class="rv" style="margin-top:14px">Quando o cenário muda, quem se antecipa ocupa o melhor lugar.</h2>
+    <p class="lead rv" style="margin-top:20px">A Praia da Avenida marcou o início da relação de Maceió com o mar. Hoje, entre o centro que se reorganiza e a expansão para o litoral sul, nasce um novo vetor de desenvolvimento.</p>
+    <ol class="vsteps">
+      <li class="rv"><b>Centro administrativo</b><span>A consolidação do centro administrativo na região da Praça dos Palmares aproxima os órgãos públicos.</span></li>
+      <li class="rv" style="--dl:.1s"><b>Reurbanização</b><span>Projetos de reurbanização devolvem o protagonismo ao eixo da Praia da Avenida.</span></li>
+      <li class="rv" style="--dl:.2s"><b>Litoral sul</b><span>O eixo se conecta diretamente ao crescimento do litoral sul de Alagoas.</span></li>
+    </ol>
+    <p class="rv fecho">O Horizon chega como o novo polo corporativo dessa transformação.</p>
+    <div class="cta-row rv"><a class="btn" href="#contato">Quero chegar antes <span class="ar">→</span></a></div>
   </div>
 </section>
 
@@ -634,16 +665,15 @@ if ('IntersectionObserver' in window && !reduce) {
 }
 
 /* ===== Profundidade na foto do topo ===== */
-var plx = document.querySelector('[data-plx]'), ticking = false;
+var plxs = [].slice.call(document.querySelectorAll('[data-plx]')), ticking = false;
 function frame(){
-  if (!reduce && plx) {
+  if (!reduce) plxs.forEach(function(plx){
     var r = plx.parentNode.getBoundingClientRect(), vh = window.innerHeight;
-    if (r.bottom > 0) {
-      var room = (plx.offsetHeight - r.height) / 2;
-      var off = Math.max(-room, Math.min(room, (r.top + r.height / 2 - vh / 2) * -parseFloat(plx.dataset.plx)));
-      plx.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
-    }
-  }
+    if (r.bottom < -100 || r.top > vh + 100) return;
+    var room = (plx.offsetHeight - r.height) / 2;
+    var off = Math.max(-room, Math.min(room, (r.top + r.height / 2 - vh / 2) * -parseFloat(plx.dataset.plx)));
+    plx.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+  });
   ticking = false;
 }
 window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, {passive:true});
