@@ -120,6 +120,13 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .vsteps li::before{content:counter(v,decimal-leading-zero);grid-row:span 2;font-family:var(--f-label);font-size:20px;color:var(--bronze-l);letter-spacing:.1em}
 .vsteps b{font-family:var(--f-label);font-weight:500;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:#fff}
 .vsteps span{font-size:16px;line-height:1.5}
+.vnum{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(185,151,114,.25);margin-top:28px}
+.vnum>div{background:var(--ink);padding:20px 16px}
+.vnum b{display:block;font-weight:200;font-size:clamp(26px,2.6vw,34px);line-height:1.1;color:var(--bronze-l);white-space:nowrap}
+.vnum>div>span{display:block;margin-top:8px;font-size:14px;line-height:1.4}
+.vfonte{margin-top:10px;font-size:12px;color:#9A938A}
+.vfonte a{color:#B8B0A6}
+@media (max-width:520px){.vnum{grid-template-columns:1fr}}
 .vetor .fecho{margin-top:26px;font-size:clamp(17px,1.5vw,19px);color:#fff}
 @media (max-width:900px){.vetor{grid-template-columns:1fr}}
 
@@ -357,10 +364,16 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
     <h2 class="rv" style="margin-top:14px">Quando o cenário muda, quem se antecipa ocupa o melhor lugar.</h2>
     <p class="lead rv" style="margin-top:20px">A Praia da Avenida marcou o início da relação de Maceió com o mar. Hoje, entre o centro que se reorganiza e a expansão para o litoral sul, nasce um novo vetor de desenvolvimento.</p>
     <ol class="vsteps">
-      <li class="rv"><b>Centro administrativo</b><span>A consolidação do centro administrativo na região da Praça dos Palmares aproxima os órgãos públicos.</span></li>
+      <li class="rv"><b>Novo Centro Administrativo</b><span>A primeira PPP da história de Maceió está em obras no entorno da Praça Zumbi dos Palmares e vai reunir as secretarias da Prefeitura no centro.</span></li>
       <li class="rv" style="--dl:.1s"><b>Reurbanização</b><span>Projetos de reurbanização devolvem o protagonismo ao eixo da Praia da Avenida.</span></li>
       <li class="rv" style="--dl:.2s"><b>Litoral sul</b><span>O eixo se conecta diretamente ao crescimento do litoral sul de Alagoas.</span></li>
     </ol>
+    <div class="vnum rv">
+      <div><b>R$ 197 mi</b><span>de investimento privado no Novo Centro Administrativo</span></div>
+      <div><b><span data-count="15">15</span></b><span>secretarias e órgãos municipais que vão funcionar ali</span></div>
+      <div><b>~1.460</b><span>servidores previstos no complexo</span></div>
+    </div>
+    <p class="vfonte rv">Fonte: <a href="https://maceio.al.gov.br/noticias/gp/estamos-devolvendo-vida-ao-centro-de-maceio-destaca-prefeito-durante-vistoria-ao-novo-centro-administrativo" target="_blank" rel="noopener">Prefeitura de Maceió, 23/07/2026</a></p>
     <p class="rv fecho">O Horizon chega como o novo polo corporativo dessa transformação.</p>
     <div class="cta-row rv"><a class="btn" href="#contato">Quero chegar antes <span class="ar">→</span></a></div>
   </div>
