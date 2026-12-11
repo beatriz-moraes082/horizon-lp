@@ -214,6 +214,16 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 .cred div{display:flex;flex-direction:column;gap:4px}
 .cred small{font-family:var(--f-label);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 .cred b{font-weight:400;font-size:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--text)}
+/* Entrada da faixa (só no computador; no celular fica sempre visível): rótulo desce, nome sobe, filete bronze abre, em sequência */
+@media (min-width:761px) and (pointer:fine){
+  .js .cred .rv{opacity:1;transform:none;transition:none}
+  .js .cred small{opacity:0;transform:translateY(-10px);transition:opacity .7s ease,transform .9s var(--ease);transition-delay:var(--dl,0s)}
+  .js .cred b{transform:translateY(100%);clip-path:inset(0 0 100% 0);transition:transform 1s var(--ease),clip-path 1s var(--ease);transition-delay:calc(var(--dl,0s) + .15s)}
+  .js .cred .rv::after{content:"";width:34px;height:1px;margin:8px auto 0;background:var(--bronze);transform:scaleX(0);transition:transform .9s var(--ease);transition-delay:calc(var(--dl,0s) + .45s)}
+  .js .cred .rv.in small{opacity:1;transform:none}
+  .js .cred .rv.in b{transform:none;clip-path:inset(0)}
+  .js .cred .rv.in::after{transform:none}
+}
 
 /* ===== FAQ ===== */
 .faq{max-width:880px;margin:36px auto 0}
@@ -333,7 +343,7 @@ fbq('track','PageView');
       <small>Markup Incorporações apresenta</small>
       <img src="img/logo-horizon-branco.png" alt="Horizon Trade Center" width="160" height="39">
     </a>
-    <a href="#contato" class="nav-cta">Receber a tabela</a>
+    <a href="#contato" class="nav-cta">Ver salas disponíveis</a>
   </div>
 </header>
 
@@ -351,7 +361,7 @@ fbq('track','PageView');
       <div><b><span data-count="80">80</span>%</b><span>das salas com vista mar</span></div>
     </div>
     <div class="cta-row ld" style="--d:.95s">
-      <a class="btn" href="#contato">Quero a tabela de salas <span class="ar">→</span></a>
+      <a class="btn" href="#contato">Quero minha sala <span class="ar">→</span></a>
     </div>
   </div>
   <a class="cue" href="#motivos" aria-label="Rolar para baixo">Role<i></i></a>
@@ -529,7 +539,7 @@ fbq('track','PageView');
       <div class="rv" style="--dl:.15s"><h3>Durante a obra</h3><p>Parcelas a preço de custo, com acompanhamento dos condôminos.</p></div>
       <div class="rv" style="--dl:.3s"><h3>Fim do prazo</h3><p>Sala quitada, sem financiamento bancário.</p></div>
     </div>
-    <div class="cta-row rv"><a class="btn" href="#contato">Quero ver os valores da minha sala <span class="ar">→</span></a></div>
+    <div class="cta-row rv"><a class="btn" href="#contato">Quero minha sala <span class="ar">→</span></a></div>
     <p class="small" style="margin-top:22px">Valores da tabela de pré-lançamento, reajustados mensalmente pelo INCC-DI. As parcelas da obra começam com o fechamento do grupo (75% das unidades comercializadas). Sujeito a disponibilidade.</p>
   </div>
 </section>
@@ -537,9 +547,9 @@ fbq('track','PageView');
 <!-- ===================== CREDIBILIDADE ===================== -->
 <div class="cred">
   <div class="rv"><small>Realização e incorporação</small><b>Markup</b></div>
-  <div class="rv" style="--dl:.08s"><small>Construção</small><b>Plano A Engenharia</b></div>
-  <div class="rv" style="--dl:.16s"><small>Projeto</small><b>Mariano Teixeira</b></div>
-  <div class="rv" style="--dl:.24s"><small>Entrega prevista</small><b>Junho de 2032</b></div>
+  <div class="rv" style="--dl:.18s"><small>Construção</small><b>Plano A Engenharia</b></div>
+  <div class="rv" style="--dl:.36s"><small>Projeto</small><b>Mariano Teixeira</b></div>
+  <div class="rv" style="--dl:.54s"><small>Entrega prevista</small><b>Junho de 2032</b></div>
 </div>
 
 <!-- ===================== FAQ ===================== -->
@@ -567,7 +577,7 @@ fbq('track','PageView');
     <!-- DEV: ligar o envio ao CRM (Kommo) / webhook. Hoje o formulário valida, dispara o evento no dataLayer e mostra a tela de sucesso. -->
     <form id="form" novalidate>
       <div class="f"><label class="t" for="nome">Nome</label><input type="text" id="nome" name="nome" autocomplete="name" required><span class="msg">Digite seu nome.</span></div>
-      <div class="f"><label class="t" for="whats">WhatsApp</label><input type="tel" id="whats" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(82) 90000-0000" required><span class="msg">Digite um WhatsApp com DDD.</span></div>
+      <div class="f"><label class="t" for="whats">WhatsApp</label><input type="tel" id="whats" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(82) 90000-0000" required><span class="msg">Digite um celular válido com DDD, ex.: (82) 90000-0000.</span></div>
       <div class="f"><label class="t" for="email">E-mail</label><input type="email" id="email" name="email" autocomplete="email" required><span class="msg">Digite um e-mail válido.</span></div>
 
       <fieldset data-req>
@@ -576,14 +586,6 @@ fbq('track','PageView');
           <label><input type="radio" name="objetivo" value="Sala para escritório ou consultório"><span>Escritório ou consultório</span></label>
           <label><input type="radio" name="objetivo" value="Investimento"><span>Investimento</span></label>
           <label><input type="radio" name="objetivo" value="Os dois"><span>Os dois</span></label>
-        </div>
-      </fieldset>
-      <fieldset data-req>
-        <legend>Qual sua área de atuação?</legend>
-        <div class="opts">
-          <label><input type="radio" name="area" value="Direito"><span>Direito</span></label>
-          <label><input type="radio" name="area" value="Saúde"><span>Saúde</span></label>
-          <label><input type="radio" name="area" value="Outra"><span>Outra</span></label>
         </div>
       </fieldset>
       <fieldset data-req>
@@ -597,7 +599,7 @@ fbq('track','PageView');
 
       <label class="chk" id="chk-wrap"><input type="checkbox" id="lgpd" name="lgpd"> <span>Autorizo o contato da equipe do Horizon pelo WhatsApp e por e-mail sobre este empreendimento.</span></label>
 
-      <button class="btn" type="submit">Quero a tabela de salas <span class="ar">→</span></button>
+      <button class="btn" type="submit">Quero minha sala <span class="ar">→</span></button>
     </form>
 
     <div class="ok" id="ok" role="status" aria-live="polite">
@@ -623,7 +625,7 @@ fbq('track','PageView');
 
 <!-- barra fixa de conversão no celular -->
 <div class="bar" id="bar">
-  <a class="btn" href="#contato">Quero a tabela de salas</a>
+  <a class="btn" href="#contato">Quero minha sala</a>
 </div>
 
 <script>
@@ -764,11 +766,20 @@ document.querySelectorAll('.faq details').forEach(function(d){
 /* ===== Máscara de WhatsApp ===== */
 var whats = document.getElementById('whats');
 whats.addEventListener('input', function(){
-  var d = whats.value.replace(/\D/g, '').slice(0, 11), out = d;
+  var d = whats.value.replace(/\D/g, '');
+  // tira o +55 (colado ou do preenchimento automático) e o zero antes do DDD
+  if (/^\s*\+\s*55/.test(whats.value) || (d.length > 11 && d.slice(0,2) === '55' && d.charAt(2) !== '9') || (d.length > 11 && d.slice(0,2) === '55' && d.length === 13)) d = d.slice(2);
+  d = d.replace(/^0+/, '').slice(0, 11);
+  var out = d;
   if (d.length > 2) out = '(' + d.slice(0,2) + ') ' + d.slice(2);
   if (d.length > 7) out = '(' + d.slice(0,2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(-4);
   whats.value = out;
 });
+
+/* Só aceita celular: DDD que existe + 9 + 8 dígitos que não sejam todos iguais */
+function celularValido(n){
+  return /^(1[1-9]|2[12478]|3[1-578]|4[1-9]|5[1345]|6[1-9]|7[134579]|8[1-9]|9[1-9])9\d{8}$/.test(n) && !/^(\d)\1{7}$/.test(n.slice(3));
+}
 
 /* ===== Formulário ===== */
 var form = document.getElementById('form');
@@ -778,13 +789,13 @@ form.addEventListener('submit', function(e){
   function mark(el, bad){ el.classList.remove('err'); if (bad) { void el.offsetWidth; el.classList.add('err'); ok = false; } }
   var nome = form.nome.value.trim(), tel = form.whatsapp.value.replace(/\D/g, ''), mail = form.email.value.trim();
   mark(form.nome.parentNode, nome.length < 2);
-  mark(form.whatsapp.parentNode, tel.length < 10);
+  mark(form.whatsapp.parentNode, !celularValido(tel));
   mark(form.email.parentNode, !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail));
   form.querySelectorAll('fieldset[data-req]').forEach(function(fs){ mark(fs, !fs.querySelector('input:checked')); });
   mark(document.getElementById('chk-wrap'), !form.lgpd.checked);
   if (!ok) { var first = form.querySelector('.err'); if (first) first.scrollIntoView({behavior:'smooth', block:'center'}); return; }
 
-  var dados = { nome: nome, whatsapp: tel, email: mail, objetivo: form.objetivo.value, area: form.area.value, perfil: form.perfil.value, pagina: 'LP Horizon Trade Center' };
+  var dados = { nome: nome, whatsapp: tel, email: mail, objetivo: form.objetivo.value, perfil: form.perfil.value, pagina: 'LP Horizon Trade Center' };
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({event: 'lead_form_submit', form: 'horizon', perfil: dados.perfil, objetivo: dados.objetivo});
   if (window.fbq) fbq('track', 'Lead', {content_name: 'Horizon Trade Center', content_category: dados.objetivo});
