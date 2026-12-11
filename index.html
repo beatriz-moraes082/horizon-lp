@@ -3,13 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Versão de aprovação: não indexar. Tirar esta linha e o robots.txt quando for ao ar no domínio da Markup. -->
-<meta name="robots" content="noindex, nofollow">
 <title>Horizon Trade Center | Salas comerciais à beira-mar em Maceió</title>
+<link rel="canonical" href="https://horizon.markupincorporacoes.com.br/">
 <meta name="description" content="Salas comerciais à beira-mar na Praia da Avenida, Maceió. Obra a preço de custo, quitada em 60 meses. Receba a tabela de salas disponíveis.">
 <meta property="og:title" content="Horizon Trade Center | Salas à beira-mar em Maceió">
 <meta property="og:description" content="Obra a preço de custo, quitada em 60 meses. Receba a tabela de salas disponíveis.">
-<meta property="og:image" content="img/fachada.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://horizon.markupincorporacoes.com.br/">
+<meta property="og:image" content="https://horizon.markupincorporacoes.com.br/img/og-horizon.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fachada do Horizon Trade Center na Praia da Avenida, Maceió">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Mundial (fonte do folder) não está no Google Fonts: Jost é a substituta mais próxima. Trade Gothic Next Condensed → Barlow Condensed. -->
@@ -26,7 +32,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{background:var(--paper);color:var(--text);font-family:var(--f-title);font-weight:300;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 button{font:inherit;cursor:pointer}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
@@ -70,7 +76,7 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 
 /* ===== HERO ===== */
 .hero{min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1a1918}
-.hero .plx{position:absolute;left:0;right:0;top:-20%;bottom:-20%;background:url(img/fachada.jpg) 70% 40%/cover;will-change:transform}
+.hero .plx{position:absolute;left:0;right:0;top:-20%;bottom:-20%;background:url(img/fachada.webp) 70% 40%/cover;will-change:transform}
 .hero .plx>div{position:absolute;inset:0;background:inherit;animation:kb 9s var(--ease) both}
 @keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,19,18,.9) 0%,rgba(20,19,18,.72) 40%,rgba(20,19,18,.1) 74%),linear-gradient(180deg,rgba(20,19,18,.55) 0%,rgba(20,19,18,0) 26%,rgba(20,19,18,0) 60%,rgba(20,19,18,.85) 100%)}
@@ -113,7 +119,7 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 /* ===== POR QUE AGORA (centro como vetor) ===== */
 .vetor{display:grid;grid-template-columns:5fr 6fr;min-height:640px}
 .vetor .ph{position:relative;overflow:hidden;min-height:380px}
-.vetor .plx2{position:absolute;left:0;right:0;top:-12%;bottom:-12%;background:url(img/cidade-noite.jpg) center/cover;will-change:transform}
+.vetor .plx2{position:absolute;left:0;right:0;top:-12%;bottom:-12%;background:url(img/cidade-noite.webp) center/cover;will-change:transform}
 .vetor .tx{padding:clamp(64px,8vw,110px) var(--gut);max-width:680px}
 .vsteps{list-style:none;margin-top:30px;counter-reset:v}
 .vsteps li{counter-increment:v;display:grid;grid-template-columns:52px 1fr;gap:2px 6px;padding:16px 0;border-top:1px solid rgba(185,151,114,.25)}
@@ -223,7 +229,7 @@ h3{font-size:clamp(17px,1.8vw,20px)}
 
 /* ===== FORMULÁRIO ===== */
 .contato{display:grid;grid-template-columns:5fr 6fr;min-height:100vh}
-.contato .ph{position:relative;overflow:hidden;min-height:320px;background:url(img/retrato.jpg) 30% center/cover}
+.contato .ph{position:relative;overflow:hidden;min-height:320px;background:url(img/retrato.webp) 30% center/cover}
 .contato .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,19,18,.55),transparent 50%)}
 .contato .fm{padding:clamp(56px,7vw,100px) var(--gut);max-width:720px}
 .fm .lead{margin-top:14px;color:#E6E0D8}
@@ -399,7 +405,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
     <h2 class="rv" style="margin-top:14px;max-width:22ch">Escolha a sala ideal para o seu negócio</h2>
     <div class="cards">
       <a class="card rv" href="#contato">
-        <div class="ri"><img src="img/sala-tipo07b.jpg" alt="Sala frontal com vista mar" loading="lazy"></div>
+        <div class="ri"><img width="1280" height="811" src="img/sala-tipo07b.webp" alt="Sala frontal com vista mar" loading="lazy"></div>
         <div class="bd">
           <h3>Frontal vista mar</h3>
           <div class="meta"><span>75,72 m²</span><span>3 vagas</span></div>
@@ -408,7 +414,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
         </div>
       </a>
       <a class="card rv" href="#contato" style="--dl:.1s">
-        <div class="ri" style="--dl:.1s"><img src="img/sala-tipo08b.jpg" alt="Sala de cobertura" loading="lazy"></div>
+        <div class="ri" style="--dl:.1s"><img width="1280" height="717" src="img/sala-tipo08b.webp" alt="Sala de cobertura" loading="lazy"></div>
         <div class="bd">
           <h3>Cobertura</h3>
           <div class="meta"><span>58,30 a 96,25 m²</span><span>4 vagas</span></div>
@@ -417,7 +423,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
         </div>
       </a>
       <a class="card rv" href="#contato" style="--dl:.2s">
-        <div class="ri" style="--dl:.2s"><img src="img/sala-tipo18b.jpg" alt="Sala de 53 a 62 m²" loading="lazy"></div>
+        <div class="ri" style="--dl:.2s"><img width="1280" height="811" src="img/sala-tipo18b.webp" alt="Sala de 53 a 62 m²" loading="lazy"></div>
         <div class="bd">
           <h3>Salas de 53 a 62 m²</h3>
           <div class="meta"><span>53,58 a 61,62 m²</span></div>
@@ -426,7 +432,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
         </div>
       </a>
       <a class="card rv" href="#contato" style="--dl:.3s">
-        <div class="ri" style="--dl:.3s"><img src="img/sala-tipo05b.jpg" alt="Sala compacta" loading="lazy"></div>
+        <div class="ri" style="--dl:.3s"><img width="1280" height="811" src="img/sala-tipo05b.webp" alt="Sala compacta" loading="lazy"></div>
         <div class="bd">
           <h3>Compactas</h3>
           <div class="meta"><span>41,02 a 44,13 m²</span></div>
@@ -449,13 +455,13 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
     </div>
   </div>
   <div class="gal" id="gal" tabindex="0" aria-label="Galeria de imagens do Horizon">
-    <figure><img src="img/lobby.jpg" alt="Recepção com pé-direito triplo" loading="lazy" draggable="false"><figcaption>Recepção com pé-direito triplo</figcaption></figure>
-    <figure><img src="img/rooftop-praca.jpg" alt="Rooftop Garden com vista para o mar" loading="lazy" draggable="false"><figcaption>Rooftop Garden com vista mar</figcaption></figure>
-    <figure><img src="img/restaurante.jpg" alt="Restaurante panorâmico" loading="lazy" draggable="false"><figcaption>Restaurante panorâmico</figcaption></figure>
-    <figure><img src="img/auditorio.jpg" alt="Auditório e espaço multiuso" loading="lazy" draggable="false"><figcaption>Auditório</figcaption></figure>
-    <figure><img src="img/boulevard.jpg" alt="Boulevard de serviços com vista mar" loading="lazy" draggable="false"><figcaption>Boulevard com café e lojas</figcaption></figure>
-    <figure><img src="img/subsolo-verde.jpg" alt="Subsolo verde" loading="lazy" draggable="false"><figcaption>2 a 4 vagas por sala + 110 para visitantes</figcaption></figure>
-    <figure><img src="img/espaco-zen.jpg" alt="Espaço Zen no rooftop" loading="lazy" draggable="false"><figcaption>Espaço Zen</figcaption></figure>
+    <figure><img width="1280" height="717" src="img/lobby.webp" alt="Recepção com pé-direito triplo" loading="lazy" draggable="false"><figcaption>Recepção com pé-direito triplo</figcaption></figure>
+    <figure><img width="1280" height="717" src="img/rooftop-praca.webp" alt="Rooftop Garden com vista para o mar" loading="lazy" draggable="false"><figcaption>Rooftop Garden com vista mar</figcaption></figure>
+    <figure><img width="1280" height="718" src="img/restaurante.webp" alt="Restaurante panorâmico" loading="lazy" draggable="false"><figcaption>Restaurante panorâmico</figcaption></figure>
+    <figure><img width="1280" height="717" src="img/auditorio.webp" alt="Auditório e espaço multiuso" loading="lazy" draggable="false"><figcaption>Auditório</figcaption></figure>
+    <figure><img width="1280" height="717" src="img/boulevard.webp" alt="Boulevard de serviços com vista mar" loading="lazy" draggable="false"><figcaption>Boulevard com café e lojas</figcaption></figure>
+    <figure><img width="1280" height="717" src="img/subsolo-verde.webp" alt="Subsolo verde" loading="lazy" draggable="false"><figcaption>2 a 4 vagas por sala + 110 para visitantes</figcaption></figure>
+    <figure><img width="1280" height="717" src="img/espaco-zen.webp" alt="Espaço Zen no rooftop" loading="lazy" draggable="false"><figcaption>Espaço Zen</figcaption></figure>
   </div>
   <div class="gal-bar"><div class="track"><div class="fill" id="gal-fill"></div></div><span>Arraste para ver mais</span></div>
 </section>
@@ -473,7 +479,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
   </div>
   <div class="wrap" style="max-width:1440px">
     <div class="map ri" id="map">
-      <img src="img/aerea.jpg" alt="Vista aérea da Praia da Avenida com o Horizon Trade Center e os órgãos públicos próximos" loading="lazy">
+      <img width="1920" height="893" src="img/aerea.webp" alt="Vista aérea da Praia da Avenida com o Horizon Trade Center e os órgãos públicos próximos" loading="lazy">
       <!-- posições tiradas do mapa do folder (pág. 7) -->
       <span class="pin" style="left:67.9%;top:12%;--i:1">Novo Centro Administrativo<br>da Prefeitura de Maceió</span>
       <span class="pin" style="left:60.3%;top:20%;--i:2">Procuradoria-Geral do<br>Município de Maceió</span>
@@ -595,7 +601,7 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
 <footer>
   <div class="wrap">
     <div class="ft">
-      <img src="img/logo-markup-branco.png" alt="Markup Incorporações" loading="lazy">
+      <img width="600" height="349" src="img/logo-markup-branco.png" alt="Markup Incorporações" loading="lazy">
       <span>Av. Doutor Antônio Gouveia, 61, sala 307 · Maceió/AL</span>
       <a href="tel:+5582982294001">(82) 98229-4001</a>
     </div>
