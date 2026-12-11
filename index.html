@@ -310,6 +310,18 @@ footer{background:#161514;color:#A9A198;padding:56px 0 110px;font-size:14px}
   html{scroll-behavior:auto}
 }
 </style>
+<!-- Meta Pixel (Markup Inc.) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1827887605272990');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1827887605272990&ev=PageView&noscript=1"></noscript>
+<!-- Fim do Meta Pixel -->
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -775,6 +787,7 @@ form.addEventListener('submit', function(e){
   var dados = { nome: nome, whatsapp: tel, email: mail, objetivo: form.objetivo.value, area: form.area.value, perfil: form.perfil.value, pagina: 'LP Horizon Trade Center' };
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({event: 'lead_form_submit', form: 'horizon', perfil: dados.perfil, objetivo: dados.objetivo});
+  if (window.fbq) fbq('track', 'Lead', {content_name: 'Horizon Trade Center', content_category: dados.objetivo});
   // DEV: enviar `dados` ao CRM aqui (fetch para o webhook).
 
   form.style.display = 'none';
